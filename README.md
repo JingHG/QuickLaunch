@@ -13,7 +13,11 @@
 ---
 
 <p align="center">
-  <img src="preview.png" alt="QuickLaunch 现代化 Fluent 界面预览" width="680" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="preview_dark.png">
+    <source media="(prefers-color-scheme: light)" srcset="preview_light.png">
+    <img alt="QuickLaunch 首次启动初始主界面" src="preview.png" width="480">
+  </picture>
 </p>
 
 ---
