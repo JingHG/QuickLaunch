@@ -1,0 +1,38 @@
+# Build & Binary Outputs
+*.exe
+*.dll
+*.pdb
+bin/
+obj/
+publish/
+release/
+
+# Test & Stress Test Outputs
+debug_*.png
+test_*.png
+stress_test_*.txt
+test_roundtrip.reg
+*.reg
+build_*.txt
+*.log
+
+# IDE & Editor Files
+.vs/
+.vscode/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# OS & Temporary Files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+*.tmp
+*.bak
+*.old
+*.swp
+*~
+
+# Keep necessary preview images
+!preview_dark.png

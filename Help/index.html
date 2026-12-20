@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TurboLaunch Win11 用户帮助文档与使用指南</title>
+    <style>
+        :root {
+            --bg-color: #0f172a;
+            --card-bg: rgba(30, 41, 59, 0.7);
+            --sidebar-bg: #1e293b;
+            --text-primary: #f8fafc;
+            --text-secondary: #94a3b8;
+            --accent: #3b82f6;
+            --accent-hover: #2563eb;
+            --border-color: rgba(255, 255, 255, 0.1);
+            --code-bg: #090d16;
+            --tag-bg: rgba(59, 130, 246, 0.15);
+        }
+        [data-theme="light"] {
+            --bg-color: #f1f5f9;
+            --card-bg: rgba(255, 255, 255, 0.85);
+            --sidebar-bg: #ffffff;
+            --text-primary: #0f172a;
+            --text-secondary: #475569;
+            --accent: #2563eb;
+            --accent-hover: #1d4ed8;
+            --border-color: rgba(0, 0, 0, 0.1);
+            --code-bg: #e2e8f0;
+            --tag-bg: rgba(37, 99, 235, 0.1);
+        }
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Microsoft YaHei UI", sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-primary);
+            line-height: 1.6;
+            display: flex;
+            min-height: 100vh;
+        }
+        #sidebar {
+            width: 280px;
+            background: var(--sidebar-bg);
+            border-right: 1px solid var(--border-color);
+            padding: 24px 16px;
+            position: fixed;
+            top: 0; bottom: 0; left: 0;
+            overflow-y: auto;
+            backdrop-filter: blur(12px);
+        }
+        .brand {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            padding-bottom: 20px;
+            border-bottom: 1px solid var(--border-color);
+            margin-bottom: 20px;
+        }
+        .brand-logo {
+            width: 36px;
+            height: 36px;
+            border-radius: 8px;
+            background: linear-gradient(135deg, #3b82f6, #8b5cf6);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 20px;
+        }
+        .brand-title {
+            font-size: 16px;
+            font-weight: 700;
+        }
+        .brand-ver {
+            font-size: 11px;
+            color: var(--accent);
+            font-weight: 600;
+            text-transform: uppercase;
+        }
+        .nav-group {
+            margin-bottom: 16px;
+        }
+        .nav-title {
+            font-size: 11px;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            color: var(--text-secondary);
+            margin-bottom: 8px;
+            padding-left: 10px;
+        }
+        .nav-item {
+            display: block;
+            padding: 8px 12px;
+            border-radius: 6px;
+            color: var(--text-secondary);
+            text-decoration: none;
+            font-size: 13.5px;
+            transition: all 0.15s ease;
+        }
+        .nav-item:hover, .nav-item.active {
+            background: var(--tag-bg);
+            color: var(--accent);
+            font-weight: 600;
+        }
+        #main {
+            margin-left: 280px;
+            flex: 1;
+            padding: 36px 48px;
+            max-width: 1024px;
+        }
+        .topbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 32px;
+        }
+        .btn-toggle {
+            padding: 6px 14px;
+            border-radius: 6px;
+            border: 1px solid var(--border-color);
+            background: var(--card-bg);
+            color: var(--text-primary);
+            cursor: pointer;
+            font-size: 13px;
+            font-weight: 500;
+            transition: all 0.2s;
+        }
+        .btn-toggle:hover {
+            border-color: var(--accent);
+            color: var(--accent);
+        }
+        h1 { font-size: 28px; margin-bottom: 12px; }
+        h2 { font-size: 22px; margin-top: 36px; margin-bottom: 16px; border-bottom: 1px solid var(--border-color); padding-bottom: 8px; }
+        h3 { font-size: 17px; margin-top: 24px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; color: var(--text-secondary); font-size: 14.5px; }
+        .feature-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 16px;
+            margin: 20px 0;
+        }
+        .card {
+            background: var(--card-bg);
+            border: 1px solid var(--border-color);
+            border-radius: 10px;
+            padding: 20px;
+            backdrop-filter: blur(10px);
+        }
+        .card h4 {
+            font-size: 15px;
+            margin-bottom: 8px;
+            color: var(--accent);
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .tag {
+            display: inline-block;
+            padding: 2px 8px;
+            border-radius: 4px;
+            background: var(--tag-bg);
+            color: var(--accent);
+            font-size: 11.5px;
+            font-weight: 600;
+            margin-right: 6px;
+        }
+        ul, ol {
+            margin-left: 20px;
+            margin-bottom: 16px;
+            color: var(--text-secondary);
+            font-size: 14px;
+        }
+        li { margin-bottom: 6px; }
+        kbd {
+            background: var(--code-bg);
+            border: 1px solid var(--border-color);
+            border-radius: 4px;
+            padding: 2px 6px;
+            font-size: 12px;
+            font-family: monospace;
+            color: var(--accent);
+        }
+        .alert {
+            background: var(--tag-bg);
+            border-left: 4px solid var(--accent);
+            padding: 12px 16px;
+            border-radius: 0 8px 8px 0;
+            margin: 16px 0;
+            font-size: 13.5px;
+        }
+    </style>
+</head>
+<body>
+    <div id="sidebar">
+        <div class="brand">
+            <div class="brand-logo">🚀</div>
+            <div>
+                <div class="brand-title">TurboLaunch Win11</div>
+                <div class="brand-ver">v1.8 • 帮助文档</div>
+            </div>
+        </div>
+        <div class="nav-group">
+            <div class="nav-title" data-i18n="nav.overview">文档概览</div>
+            <a href="#intro" class="nav-item active" data-i18n="nav.intro">1. 产品概述与特性</a>
+            <a href="#gestures" class="nav-item" data-i18n="nav.gestures">2. 鼠标手势与交互逻辑</a>
+            <a href="#inhibit" class="nav-item" data-i18n="nav.inhibit">3. 控制按钮隐藏规则</a>
+            <a href="#prefs" class="nav-item" data-i18n="nav.prefs">4. 参数设置详解</a>
+            <a href="#i18n" class="nav-item" data-i18n="nav.i18n">5. 多语言与备份规则</a>
+            <a href="#actions" class="nav-item" data-i18n="nav.actions">6. 11大系统快捷操作</a>
+            <a href="#faq" class="nav-item" data-i18n="nav.faq">7. 常用热键与常见问题</a>
+        </div>
+    </div>
+
+    <div id="main">
+        <div class="topbar">
+            <div>
+                <span class="tag">Windows 11 Fluent</span>
+                <span class="tag">64-Bit Native</span>
+                <span class="tag">v1.8 Official</span>
+            </div>
+            <div style="display: flex; gap: 10px;">
+                <button class="btn-toggle" onclick="toggleLanguage()" id="btnLang">English</button>
+                <button class="btn-toggle" onclick="toggleTheme()" id="btnTheme">🌓 浅色模式</button>
+            </div>
+        </div>
+
+        <section id="intro">
+            <h1 data-i18n="intro.title">TurboLaunch Win11 官方帮助文档</h1>
+            <p data-i18n="intro.lead">TurboLaunch Win11 是一款专为 Windows 11 全新设计的现代化桌面超级工具栏与极速启动器，完全复刻经典老版所有功能与注册表配置，并引入原生 64 位高性能渲染、Mica 云母亚克力特效与全量多语言支持。</p>
+            
+            <div class="feature-grid">
+                <div class="card">
+                    <h4 data-i18n="intro.f1.title">🚀 原生 64 位架构</h4>
+                    <p data-i18n="intro.f1.desc">彻底重构为 64 位原生流水线，支持内存自动极致压缩（工作集精简至 2MB~10MB），瞬间启动秒级加载。</p>
+                </div>
+                <div class="card">
+                    <h4 data-i18n="intro.f2.title">🎨 统一 Fluent 视觉</h4>
+                    <p data-i18n="intro.f2.desc">外部程序图标、任务栏与托盘图标、关于窗口、标题栏均统一为最新款高清 Fluent 矢量火箭 Logo。</p>
+                </div>
+                <div class="card">
+                    <h4 data-i18n="intro.f3.title">🌐 动态多语言引擎</h4>
+                    <p data-i18n="intro.f3.desc">新增简体中文与 English 原生多语言切换，支持跟随 Windows 操作系统语言自动识别并即时热加载。</p>
+                </div>
+                <div class="card">
+                    <h4 data-i18n="intro.f4.title">🛡️ 智能防误触保护</h4>
+                    <p data-i18n="intro.f4.desc">独创禁用最小化与禁用关闭按钮自动隐藏规则，搭配 Ctrl 临时提权覆写，兼具安全性与清爽体验。</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="gestures">
+            <h2 data-i18n="gestures.title">2. 鼠标手势与日常交互逻辑</h2>
+            <ul>
+                <li><strong data-i18n="gestures.g1.title">双击标题栏上卷收起/展开：</strong><span data-i18n="gestures.g1.desc">双击主界面顶部标题栏空白处，窗口可在正常网格形态与超窄微型上卷栏之间瞬间切换。</span></li>
+                <li><strong data-i18n="gestures.g2.title">自动上卷防误触手势：</strong><span data-i18n="gestures.g2.desc">在上卷状态下，鼠标掠过不会误触展开；只有明确点击上卷栏，或向其拖放文件时才会平滑展开。</span></li>
+                <li><strong data-i18n="gestures.g3.title">Ctrl + 鼠标滚轮界面无级缩放：</strong><span data-i18n="gestures.g3.desc">按住 <kbd>Ctrl</kbd> 键并滚动鼠标滚轮，可在 50% ~ 200% 之间平滑无级调节软件缩放比例。</span></li>
+                <li><strong data-i18n="gestures.g4.title">屏幕边缘智能磁吸吸附：</strong><span data-i18n="gestures.g4.desc">拖拽窗口靠近屏幕上、下、左、右任意边缘时，窗口将自动平滑吸附停靠，严防移出可视区。</span></li>
+                <li><strong data-i18n="gestures.g5.title">槽位复制/互换/排列操作：</strong><span data-i18n="gestures.g5.desc">右键点击任意卡片选择复制、互换或排列，顶部操作横幅提示引导，点击目标卡片即可完成，按 <kbd>Esc</kbd> 随时取消。</span></li>
+            </ul>
+        </section>
+
+        <section id="inhibit">
+            <h2 data-i18n="inhibit.title">3. 控制按钮隐藏规则与保护机制</h2>
+            <div class="alert" data-i18n="inhibit.alert">
+                为了在 Windows 11 下提供更纯净的桌面驻留体验与防止日常高频误操作，TurboLaunch 引入了专属的控制按钮自动隐藏规则。
+            </div>
+            <ul>
+                <li><strong data-i18n="inhibit.i1.title">开启【禁止最小化】(InhibitMinimize)：</strong><span data-i18n="inhibit.i1.desc">右上角最小化按钮（─）自动完全隐藏，消除多余按键空间并杜绝误触。如确需最小化，按住 <kbd>Ctrl</kbd> 点击对应区域即可强制最小化。</span></li>
+                <li><strong data-i18n="inhibit.i2.title">开启【禁用关闭按钮】(InhibitClose)：</strong><span data-i18n="inhibit.i2.desc">右上角关闭按钮（✕）自动完全隐藏，保持启动器常驻桌面防止误关。按住 <kbd>Ctrl</kbd> 点击仍可强制退出。</span></li>
+                <li><strong data-i18n="inhibit.i3.title">开启【禁止移动窗口】(InhibitMove)：</strong><span data-i18n="inhibit.i3.desc">锁定窗口在桌面的坐标位置；如需临时调整停靠位置，按住 <kbd>Ctrl</kbd> 拖动标题栏即可。</span></li>
+                <li><strong data-i18n="inhibit.i4.title">保护权限全局提权机制：</strong><span data-i18n="inhibit.i4.desc">所有被锁定的右键菜单项（如禁止配置按钮、禁止设置）均支持按住 <kbd>Ctrl</kbd> 临时覆写管理。</span></li>
+            </ul>
+        </section>
+
+        <section id="prefs">
+            <h2 data-i18n="prefs.title">4. 参数设置 (Preferences) 全解析</h2>
+            <p data-i18n="prefs.desc">右键点击任意空白处选择【参数设置】，包含 8 大功能分类面板：</p>
+            <ul>
+                <li><strong>常规 (General)：</strong>随 Windows 自动启动、总在最前置顶、边缘磁吸、单实例运行、托盘图标显示、全局唤出热键与鼠标对齐呼出。</li>
+                <li><strong>标题栏与上卷：</strong>3 种标题栏样式（标准、极简标题文字、隐藏标题栏）、自动上卷延迟毫秒设置。</li>
+                <li><strong>外观与主题 (Appearance)：</strong>4 套 Win11 主题（暗色/浅色/午夜玻璃/经典复古）、Mica / 亚克力模糊特效开关、50%~200% 分辨率缩放比例、扁平化卡片外观。</li>
+                <li><strong>按钮与群组 (Groups)：</strong>群组数量配置 (1-20)、网格行数与列数、群组导航位置（顶/底/左/右）或微调箭头模式、群组名称重命名。</li>
+                <li><strong>字体 (Fonts)：</strong>按钮表面文字开关、按钮名称字体、群组标签字体、底部状态栏字体独立样式设置（字号、粗体、斜体、下划线）。</li>
+                <li><strong>声音 (Sounds)：</strong>启用交互音效反馈，6 大事件独立测试试听。</li>
+                <li><strong>保护 (Protection)：</strong>禁止移动、禁用最小化与关闭按钮隐藏规则、保护密码设置。</li>
+                <li><strong>维护与语言 (Language)：</strong>多语言模式切换、注册表配置备份导出与恢复导入、默认工作文件夹设定。</li>
+            </ul>
+        </section>
+
+        <section id="i18n">
+            <h2 data-i18n="i18n.title">5. 多语言切换与备份导出国际化规则</h2>
+            <h3>多语言切换模式</h3>
+            <ul>
+                <li><strong>自动匹配模式 (默认)：</strong>根据当前 Windows 操作系统的语言区域自动加载对应语言界面。</li>
+                <li><strong>手动选择：</strong>在设置中可自由指定【简体中文】或【English (United States)】。</li>
+                <li><strong>即时热切换：</strong>修改语言点击应用后，主窗口标题、菜单、状态栏、提示信息及关于页面立即动态重载，完全无需重启软件！</li>
+            </ul>
+            <h3>备份导出默认文件名国际化规则</h3>
+            <ul>
+                <li>在简体中文环境下，备份默认文件名为：<code>TurboLaunch_配置备份_yyyy-MM-dd.reg</code></li>
+                <li>在英文环境下，备份默认文件名为：<code>TurboLaunch_Backup_yyyy-MM-dd.reg</code></li>
+                <li>彻底移除硬编码文本，时间戳规则规范统一，方便归档和多设备同步。</li>
+            </ul>
+        </section>
+
+        <section id="actions">
+            <h2 data-i18n="actions.title">6. 11 大系统级快捷操作</h2>
+            <p data-i18n="actions.desc">右键点击按钮槽位进入【按钮属性】->【执行操作】，可选择 11 大高效系统动作：</p>
+            <ol>
+                <li>锁定计算机 (Lock Computer)</li>
+                <li>切换用户 (Switch User)</li>
+                <li>注销当前账户 (Log Off)</li>
+                <li>睡眠 (Sleep)</li>
+                <li>休眠 (Hibernate)</li>
+                <li>重新启动 (Restart)</li>
+                <li>关闭计算机 (Shut Down)</li>
+                <li>清空回收站 (Empty Recycle Bin)</li>
+                <li>弹出驱动器介质 (Eject Media)</li>
+                <li>启动屏幕保护程序 (Screen Saver)</li>
+                <li><strong>电脑熄屏 (Screen Off)：</strong>瞬间关闭显示器电源，节能省电且支持鼠标微动即刻唤醒。</li>
+            </ol>
+        </section>
+
+        <section id="faq">
+            <h2 data-i18n="faq.title">7. 常用热键与常见问题 (FAQ)</h2>
+            <ul>
+                <li><kbd>F1</kbd>：唤出内置帮助文档查看器</li>
+                <li><kbd>Ctrl</kbd> + <kbd>Tab</kbd>：循环切换至下一群组</li>
+                <li><kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>Tab</kbd>：循环切换至上一群组</li>
+                <li><kbd>Ctrl</kbd> + 滚轮：无级缩放界面大小 (50% - 200%)</li>
+                <li><kbd>Esc</kbd>：退出或取消当前的复制/交换/排列操作</li>
+            </ul>
+        </section>
+    </div>
+
+    <script>
+        let isEn = false;
+        let isLight = false;
+
+        function toggleTheme() {
+            isLight = !isLight;
+            document.documentElement.setAttribute('data-theme', isLight ? 'light' : 'dark');
+            document.getElementById('btnTheme').innerText = isLight ? '🌓 深色模式' : '🌓 浅色模式';
+        }
+
+        function toggleLanguage() {
+            isEn = !isEn;
+            document.getElementById('btnLang').innerText = isEn ? '简体中文' : 'English';
+            // Language content toggle
+            document.querySelectorAll('[data-i18n]').forEach(el => {
+                const key = el.getAttribute('data-i18n');
+                if (isEn) {
+                    if (key === 'intro.title') el.innerText = "TurboLaunch Win11 Official Documentation";
+                    if (key === 'intro.lead') el.innerText = "TurboLaunch Win11 is a modern desktop toolbar & high-speed launcher built for Windows 11, preserving 100% legacy configurations with native 64-bit architecture, Mica blur, and full i18n multi-language support.";
+                    if (key === 'gestures.title') el.innerText = "2. Mouse Gestures & Interaction Logic";
+                    if (key === 'inhibit.title') el.innerText = "3. Control Button Inhibit & Safety Rules";
+                    if (key === 'prefs.title') el.innerText = "4. Preferences Guide (8 Tabs)";
+                    if (key === 'i18n.title') el.innerText = "5. Multi-Language & Backup Naming Rules";
+                    if (key === 'actions.title') el.innerText = "6. 11 Built-in System Actions";
+                    if (key === 'faq.title') el.innerText = "7. Hotkeys & Frequently Asked Questions";
+                } else {
+                    if (key === 'intro.title') el.innerText = "TurboLaunch Win11 官方帮助文档";
+                    if (key === 'intro.lead') el.innerText = "TurboLaunch Win11 是一款专为 Windows 11 全新设计的现代化桌面超级工具栏与极速启动器，完全复刻经典老版所有功能与注册表配置，并引入原生 64 位高性能渲染、Mica 云母亚克力特效与全量多语言支持。";
+                    if (key === 'gestures.title') el.innerText = "2. 鼠标手势与日常交互逻辑";
+                    if (key === 'inhibit.title') el.innerText = "3. 控制按钮隐藏规则与保护机制";
+                    if (key === 'prefs.title') el.innerText = "4. 参数设置 (Preferences) 全解析";
+                    if (key === 'i18n.title') el.innerText = "5. 多语言切换与备份导出国际化规则";
+                    if (key === 'actions.title') el.innerText = "6. 11 大系统级快捷操作";
+                    if (key === 'faq.title') el.innerText = "7. 常用热键与常见问题 (FAQ)";
+                }
+            });
+        }
+    </script>
+</body>
+</html>

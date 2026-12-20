@@ -1,0 +1,3382 @@
+{
+  "zh-CN": {
+    "meta": {
+      "langName": "🇨🇳 简体中文 (Simplified Chinese)",
+      "pageTitle": "QuickLaunch Win11 - 用户帮助文档与使用指南",
+      "brand": "QuickLaunch Win11",
+      "badge": "v2.0 官方文档",
+      "subtitle": "专为 Windows 11 设计的现代化桌面超级工具栏与极速启动器",
+      "searchPlaceholder": "搜索功能、热键、系统操作 (例如: 熄屏, 缩放, 备份)...",
+      "navTitle": "快速导航",
+      "themeToggle": "切换深浅模式",
+      "footer": "© 2026 QuickLaunch Win11 项目组. 兼容经典版本配置与备份. 原生 64 位高性能构建."
+    },
+    "nav": [
+      {
+        "id": "intro",
+        "icon": "🚀",
+        "title": "1. 快速入门与概述"
+      },
+      {
+        "id": "gestures",
+        "icon": "🖱️",
+        "title": "2. 鼠标手势与日常交互"
+      },
+      {
+        "id": "inhibit",
+        "icon": "🛡️",
+        "title": "3. 按钮隐藏与安全保护"
+      },
+      {
+        "id": "prefs",
+        "icon": "⚙️",
+        "title": "4. 参数设置 (8大Tab解析)"
+      },
+      {
+        "id": "i18n",
+        "icon": "🌐",
+        "title": "5. 多语言与纯英文备份规范"
+      },
+      {
+        "id": "actions",
+        "icon": "⚡",
+        "title": "6. 11大系统级快捷操作"
+      },
+      {
+        "id": "faq",
+        "icon": "❓",
+        "title": "7. 常用热键与常见问题"
+      }
+    ],
+    "sections": {
+      "intro": {
+        "title": "1. 快速入门与概述",
+        "subtitle": "Windows 11 原生现代化桌面启动器与系统超级工具栏",
+        "desc": "QuickLaunch Win11 是一款专为 Windows 11 深度打造的高性能桌面启动器与工具栏，完全复刻经典工具栏的核心功能，同时全面引入 64 位原生多线程架构、四套现代配色主题与 10 国语言国际化体系。",
+        "cards": [
+          {
+            "icon": "⚡",
+            "title": "原生 64 位高性能",
+            "desc": "基于 .NET Framework 原生 x64 构建，内置内存智能精简机制，工作集自动优化至 15MB 以内，长久运行轻巧流畅。"
+          },
+          {
+            "icon": "🎨",
+            "title": "四套主题与圆角视觉",
+            "desc": "提供 Fluent Dark、Fluent Light、Midnight Glass 及 Classic Retro 四套配色主题，支持整体不透明度调节、圆角窗口与扁平按钮。"
+          },
+          {
+            "icon": "📂",
+            "title": "拖拽即配零门槛",
+            "desc": "从桌面、资源管理器或浏览器直接将任意程序、文件、文件夹或 URL 快捷方式拖拽至按钮槽位即可瞬间完成添加。"
+          },
+          {
+            "icon": "🚀",
+            "title": "多群组极速切换",
+            "desc": "支持最多 25 个独立群组，群组标签支持上、下、左、右四向自由布局，毫秒级无感知切换。"
+          }
+        ]
+      },
+      "gestures": {
+        "title": "2. 鼠标手势与日常交互逻辑",
+        "subtitle": "精心设计的效率手势，令桌面管理行云流水",
+        "items": [
+          {
+            "badge": "双击",
+            "title": "双击标题栏折叠/展开",
+            "desc": "双击主窗口顶部标题栏，可在完整窗口与极简上卷条之间极速切换。"
+          },
+          {
+            "badge": "防误触",
+            "title": "自动上卷防误触机制",
+            "desc": "窗口自动上卷后，鼠标掠过不会误触发展开；唯有在明确点击上卷条或拖拽文件至上卷条时，窗口才会平滑恢复展开。"
+          },
+          {
+            "badge": "滚轮",
+            "title": "Ctrl + 滚轮无级缩放",
+            "desc": "按住 Ctrl 键并在主界面任意位置滚动鼠标滚轮，可在 50% 至 200% 之间实时无级缩放整个软件界面，高分屏适配极佳。"
+          },
+          {
+            "badge": "吸附",
+            "title": "屏幕边缘智能磁吸",
+            "desc": "拖动主界面靠近屏幕上、下、左、右边缘时，窗口将自动吸附对齐，支持贴边自动隐藏。"
+          },
+          {
+            "badge": "排布",
+            "title": "复制、互换与插入排列",
+            "desc": "右键按钮可进行复制、交换或排列操作；点击操作横幅引导下的目标位置即可完成，按 Esc 键随时安全退出。"
+          },
+          {
+            "badge": "单击",
+            "title": "Ctrl + 单击：打开所在文件夹",
+            "desc": "按住 Ctrl 并单击已配置的程序按钮，将在资源管理器中打开并选中该程序（或按钮设置的工作目录）。"
+          },
+          {
+            "badge": "单击",
+            "title": "Shift + 单击：最小化启动",
+            "desc": "按住 Shift 并单击已配置的程序按钮，以最小化窗口方式启动目标程序。"
+          },
+          {
+            "badge": "拖放",
+            "title": "向按钮拖入文件",
+            "desc": "把文件拖到已配置的程序按钮上：若按钮勾选了“拖放运行”，文件路径会作为命令行参数传给该程序；若目标是文件夹按钮，则询问复制或移动文件。"
+          },
+          {
+            "badge": "热键",
+            "title": "全局热键与多显示器",
+            "desc": "在【参数设置】->【常规】可设置全局唤出热键（默认 Ctrl+Alt+Q），并可勾选“显示在鼠标位置”让窗口唤出时居中到鼠标所在显示器。"
+          }
+        ]
+      },
+      "inhibit": {
+        "title": "3. 控制按钮隐藏规则与安全保护机制",
+        "subtitle": "防止意外关闭或误触退出，打造坚如磐石的常驻工作台",
+        "items": [
+          {
+            "badge": "隐藏",
+            "title": "隐藏最小化按钮",
+            "desc": "在【参数设置】中开启“禁用最小化按钮”后，主窗口右上角的最小化按钮将被彻底隐藏，标题栏布局紧凑美观。"
+          },
+          {
+            "badge": "保护",
+            "title": "隐藏关闭按钮",
+            "desc": "开启“禁用关闭按钮”后，右上角的关闭按钮将自动隐藏，彻底杜绝在日常多任务操作中误点关闭导致托盘退出的意外。"
+          },
+          {
+            "badge": "密码",
+            "title": "参数设置密码保护",
+            "desc": "可在【保护】标签页中设置独立管理密码。开启后，打开参数设置、修改按钮属性或退出程序均需输入正确密码校验。"
+          },
+          {
+            "badge": "标题栏",
+            "title": "三种标题栏呈现模式",
+            "desc": "支持“正常标题栏”、“迷你标题栏”与“完全隐藏标题栏（极简模式）”三种呈现方式。可通过主菜单“切换标题栏显示”在正常与隐藏之间一键切换；迷你标题栏可在导入的配置文件或注册表中设置。"
+          },
+          {
+            "badge": "移动",
+            "title": "禁止移动窗口",
+            "desc": "在【参数设置】->【常规】勾选“禁止移动”后，拖动标题栏或状态栏不会移动窗口；按住 Ctrl 拖拽可临时移动。"
+          }
+        ]
+      },
+      "prefs": {
+        "title": "4. 参数设置 (Preferences) 8 大标签页全解析",
+        "subtitle": "八大专属设置面板，支持全部配置的个性化调优",
+        "tabs": [
+          {
+            "name": "常规 (General)",
+            "desc": "开机自启、总在最前、贴边吸附、禁止最小化/关闭/移动、防止重复启动同一程序、忽略空白点击、全局热键；右栏含界面多语言与维护备份（重建图标、导入备份、备份导出）。 “重建图标”会清空图标缓存并重新读取全部按钮图标，找不到目标文件的按钮显示红叉无效图标。"
+          },
+          {
+            "name": "外观 (Appearance)",
+            "desc": "四套配色主题（Fluent Dark、Fluent Light、Midnight Glass、Classic Retro）、整体不透明度、界面缩放 (50%~200%)、首选显示器、扁平按钮。"
+          },
+          {
+            "name": "按钮与群组 (Buttons & Groups)",
+            "desc": "支持自定义网格行列（最高 15 行 × 25 列）、扩容按钮槽位，配置群组数量与四向标签位置。"
+          },
+          {
+            "name": "字体 (Fonts)",
+            "desc": "按钮表面标题、状态栏提示与群组标签各自独立的字体、字号与粗体/斜体/下划线自定义。"
+          },
+          {
+            "name": "声音 (Sounds)",
+            "desc": "6 个交互音效事件（启动按钮、连接网络、断开网络、切换群组、拖放对象、按钮操作），每个事件可设为 无 / 默认内置 / 自定义 WAV 并试听。"
+          },
+          {
+            "name": "文件夹 (Folders)",
+            "desc": "为文件选择对话框设置五类默认目录：命令、参数、图标、声音、备份（可分别选择“默认”或自定义路径）。"
+          },
+          {
+            "name": "网络 (Network)",
+            "desc": "网络拨号重拨设置：重拨间隔（秒，0 = 不等待）与最大重拨次数（0 = 无限次）。"
+          },
+          {
+            "name": "保护 (Protection)",
+            "desc": "设置管理密码；开启“更改配置保护”后修改设置或按钮属性需输入密码，开启“关闭保护”后退出程序需输入密码；可保留配置菜单与拖放支持。"
+          }
+        ]
+      },
+      "i18n": {
+        "title": "5. 多语言切换与备份导出国际化规则",
+        "subtitle": "多语言国际化体系与跨平台无乱码备份规范",
+        "desc": "QuickLaunch Win11 内置强大的 Loc 动态本地化引擎，涵盖所有界面元素、各级右键菜单、二级子菜单、按钮属性与帮助文档。",
+        "rules": [
+          {
+            "title": "10 国语言无缝切换",
+            "desc": "完整支持：简体中文 (zh-CN)、繁体中文 (zh-TW)、英语 (en)、日语 (ja)、韩语 (ko)、西班牙语 (es)、法语 (fr)、俄语 (ru)、葡萄牙语 (pt)、德语 (de)。"
+          },
+          {
+            "title": "系统自动匹配策略 (Auto)",
+            "desc": "默认选择“自动 (Auto)”模式时，软件将实时感知 Windows 操作系统的区域与语言首选项，自动匹配呈现最佳本地化界面。"
+          },
+          {
+            "title": "纯英文备份导出规范",
+            "desc": "配置备份导出文件名采用纯英文规范生成：形如 QuickLaunch_Backup_20261220_120000.reg，彻底消除跨语言或非 Unicode 操作系统下的编码乱码风险。"
+          },
+          {
+            "title": "合规筛选器与安全容错",
+            "desc": "导入/导出采用严格成对的文件筛选器标准，拦截无效文件格式并提供多语言友好弹窗提示，杜绝任何程序崩溃。"
+          }
+        ]
+      },
+      "actions": {
+        "title": "6. 11 大系统级快捷操作",
+        "subtitle": "一键触发常用 Windows 运维与电源管理操作",
+        "table": [
+          {
+            "id": "1",
+            "name": "屏保",
+            "en": "Screen Saver",
+            "desc": "激活屏幕保护程序"
+          },
+          {
+            "id": "2",
+            "name": "运行程序",
+            "en": "Run Dialog",
+            "desc": "显示 Windows“运行”对话框"
+          },
+          {
+            "id": "3",
+            "name": "控制面板",
+            "en": "Control Panel",
+            "desc": "打开 Windows 控制面板"
+          },
+          {
+            "id": "4",
+            "name": "添加/删除程序",
+            "en": "Add/Remove Programs",
+            "desc": "打开“程序和功能”控制面板项（appwiz.cpl）"
+          },
+          {
+            "id": "5",
+            "name": "锁定屏幕",
+            "en": "Lock Computer",
+            "desc": "立即锁定计算机 (LockWorkStation)"
+          },
+          {
+            "id": "6",
+            "name": "注销",
+            "en": "Log Off",
+            "desc": "注销当前 Windows 用户"
+          },
+          {
+            "id": "7",
+            "name": "关闭电脑",
+            "en": "Shut Down",
+            "desc": "立即执行系统关机（shutdown /s /t 0）"
+          },
+          {
+            "id": "8",
+            "name": "重启电脑",
+            "en": "Restart",
+            "desc": "立即重新启动计算机（shutdown /r /t 0）"
+          },
+          {
+            "id": "9",
+            "name": "待机",
+            "en": "Sleep",
+            "desc": "进入节电睡眠状态"
+          },
+          {
+            "id": "10",
+            "name": "休眠",
+            "en": "Hibernate",
+            "desc": "挂起当前操作到硬盘"
+          },
+          {
+            "id": "11",
+            "name": "电脑熄屏",
+            "en": "Turn Off Monitor",
+            "desc": "通过系统广播立即关闭显示器（移动鼠标即可恢复）"
+          }
+        ]
+      },
+      "faq": {
+        "title": "7. 常用热键与常见问题 (FAQ)",
+        "subtitle": "高频热键清单与疑难问题解决方案",
+        "hotkeys": [
+          {
+            "key": "F1",
+            "desc": "在任何位置按下即可直接打开本多语言帮助文档"
+          },
+          {
+            "key": "Ctrl + Tab",
+            "desc": "按顺时针方向快速切换至下一个群组"
+          },
+          {
+            "key": "Ctrl + Shift + Tab",
+            "desc": "按逆时针方向快速切换至上一个群组"
+          },
+          {
+            "key": "Ctrl + 滚轮",
+            "desc": "在主界面任意位置平滑调整 UI 缩放比例 (50%~200%)"
+          },
+          {
+            "key": "Esc",
+            "desc": "退出复制、交换、排列操作，或关闭当前弹窗"
+          },
+          {
+            "key": "Alt + 单击槽位",
+            "desc": "快速打开选定槽位目标的属性对话框"
+          }
+        ],
+        "faqs": [
+          {
+            "q": "Q: 软件如何实现开机自启动？",
+            "a": "A: 在【参数设置】->【常规】中勾选“Windows 启动时自动运行”即可，系统将在 HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Run 中写入标准启动项。"
+          },
+          {
+            "q": "Q: 为什么部分管理员权限程序拖拽后无法正常启动？",
+            "a": "A: 如果目标程序以管理员权限安装或需要 UAC 提升，请在按钮属性中勾选“使用其他帐户/管理员运行”，或右键 QuickLaunch.exe 属性设置为以管理员权限运行。"
+          },
+          {
+            "q": "Q: 如何将老版本的配置导入新版？",
+            "a": "A: QuickLaunch 启动时会自动读取并平滑迁移注册表老键 Software\\TurboLaunch 中的全部历史槽位与群组，亦可通过【参数设置】->【常规】->【导入备份...】导入 .reg 备份文件。"
+          }
+        ]
+      }
+    }
+  },
+  "en": {
+    "meta": {
+      "langName": "🇺🇸 English (US)",
+      "pageTitle": "QuickLaunch Win11 - User Guide & Documentation",
+      "brand": "QuickLaunch Win11",
+      "badge": "v2.0 Official Guide",
+      "subtitle": "Modern Desktop Super Toolbar & High-Speed Launcher Built for Windows 11",
+      "searchPlaceholder": "Search features, hotkeys, system actions (e.g. screen off, scaling, backup)...",
+      "navTitle": "Navigation",
+      "themeToggle": "Toggle Theme",
+      "footer": "© 2026 QuickLaunch Win11 Team. Seamless backwards compatibility. Native 64-bit high performance build."
+    },
+    "nav": [
+      {
+        "id": "intro",
+        "icon": "🚀",
+        "title": "1. Getting Started & Overview"
+      },
+      {
+        "id": "gestures",
+        "icon": "🖱️",
+        "title": "2. Mouse Gestures & Interactions"
+      },
+      {
+        "id": "inhibit",
+        "icon": "🛡️",
+        "title": "3. Button Inhibit & Safety"
+      },
+      {
+        "id": "prefs",
+        "icon": "⚙️",
+        "title": "4. Preferences Guide (8 Tabs)"
+      },
+      {
+        "id": "i18n",
+        "icon": "🌐",
+        "title": "5. Multi-Language & Pure English Backup"
+      },
+      {
+        "id": "actions",
+        "icon": "⚡",
+        "title": "6. 11 Built-in System Actions"
+      },
+      {
+        "id": "faq",
+        "icon": "❓",
+        "title": "7. Hotkeys & Frequently Asked Questions"
+      }
+    ],
+    "sections": {
+      "intro": {
+        "title": "1. Getting Started & Overview",
+        "subtitle": "Native Modern Desktop Launcher & System Toolbar for Windows 11",
+        "desc": "QuickLaunch Win11 is a modern desktop toolbar & launcher designed for Windows 11, fully preserving legacy configurations while bringing 64-bit native multi-threaded performance, four modern color themes, and full 10-language internationalization.",
+        "cards": [
+          {
+            "icon": "⚡",
+            "title": "Native 64-Bit Performance",
+            "desc": "Engineered with native x64 .NET runtime and automatic working set trimming, keeping memory footprint comfortably under 15MB."
+          },
+          {
+            "icon": "🎨",
+            "title": "Four Themes & Rounded Visuals",
+            "desc": "Fluent Dark, Fluent Light, Midnight Glass and Classic Retro color themes, with opacity adjustment, rounded window corners and flat buttons."
+          },
+          {
+            "icon": "📂",
+            "title": "Drag & Drop Simplicity",
+            "desc": "Drop any application, document, folder, or internet shortcut directly onto a button slot to configure it immediately."
+          },
+          {
+            "icon": "🚀",
+            "title": "Instant Group Switching",
+            "desc": "Supports up to 25 customizable groups with 4-direction tab layouts (Top, Bottom, Left, Right) and zero-latency switching."
+          }
+        ]
+      },
+      "gestures": {
+        "title": "2. Mouse Gestures & Daily Interaction Logic",
+        "subtitle": "Carefully designed efficiency gestures for effortless desktop management",
+        "items": [
+          {
+            "badge": "Double Click",
+            "title": "Double-click Title Bar to Roll Up/Down",
+            "desc": "Double-click the top title bar to toggle instantly between full view and a compact collapsed rollup bar."
+          },
+          {
+            "badge": "No Misfire",
+            "title": "Anti-Misfire Rollup Recovery",
+            "desc": "While rolled up, fast cursor movement will never accidentally unfold the window; it smoothly restores only upon an intentional click or when dragging a file over it."
+          },
+          {
+            "badge": "Wheel",
+            "title": "Ctrl + Wheel Smooth Scaling",
+            "desc": "Hold Ctrl and scroll the mouse wheel anywhere over the main interface to seamlessly scale between 50% and 200%."
+          },
+          {
+            "badge": "Snapping",
+            "title": "Magnetic Edge Snapping",
+            "desc": "Dragging the window near any desktop edge (Top, Bottom, Left, Right) automatically snaps it into alignment with auto-hide support."
+          },
+          {
+            "badge": "Arranging",
+            "title": "Copy, Swap & Insert Placement",
+            "desc": "Right-click any slot to Copy, Swap, or Arrange buttons; follow the guide banner and click the target slot, or press Esc to cancel."
+          },
+          {
+            "badge": "Click",
+            "title": "Ctrl + Click: Open containing folder",
+            "desc": "Hold Ctrl and click a configured program button to open Explorer and select the program (or the button's working directory)."
+          },
+          {
+            "badge": "Click",
+            "title": "Shift + Click: Launch minimized",
+            "desc": "Hold Shift and click a configured program button to start the target minimized."
+          },
+          {
+            "badge": "Drop",
+            "title": "Drop files onto a button",
+            "desc": "Dropping files onto a configured program button passes their paths as command-line arguments when 'Drop and Launch' is enabled; folder buttons ask whether to copy or move the files."
+          },
+          {
+            "badge": "Hotkey",
+            "title": "Global hotkey & multi-monitor",
+            "desc": "Set the global summon hotkey (default Ctrl+Alt+Q) in Preferences -> General, and enable 'Show at mouse position' to center the window on the monitor under the cursor."
+          }
+        ]
+      },
+      "inhibit": {
+        "title": "3. Control Button Inhibit & Security Rules",
+        "subtitle": "Prevent accidental closing or misclicks, creating an unshakeable desktop companion",
+        "items": [
+          {
+            "badge": "Inhibit",
+            "title": "Inhibit Minimize Button",
+            "desc": "When 'Inhibit Minimize Button' is enabled in Preferences, the top-right minimize button is completely hidden for a clean layout."
+          },
+          {
+            "badge": "Safety",
+            "title": "Inhibit Close Button",
+            "desc": "Enabling 'Inhibit Close Button' hides the close button, preventing accidental exits or tray dismissals during busy multi-tasking."
+          },
+          {
+            "badge": "Password",
+            "title": "Password Protection",
+            "desc": "Set an administrative password in the Protection tab. When active, viewing preferences, modifying slots, or closing the app requires password verification."
+          },
+          {
+            "badge": "Title Bar",
+            "title": "Three title bar modes",
+            "desc": "Supports \"Normal\", \"Mini\" and \"Hidden\" (minimal mode) title bars. Use the main menu \"Toggle Title Bar\" to switch between normal and hidden; the mini title bar can be set via an imported configuration file or the registry."
+          },
+          {
+            "badge": "Move",
+            "title": "Inhibit moving the window",
+            "desc": "Enable 'Inhibit Move' in Preferences -> General to lock the window position; hold Ctrl while dragging the title or status bar to move it temporarily."
+          }
+        ]
+      },
+      "prefs": {
+        "title": "4. Preferences Guide (8 Dedicated Tabs)",
+        "subtitle": "Eight comprehensive preference tabs for thorough customization",
+        "tabs": [
+          {
+            "name": "General",
+            "desc": "Auto-start, always on top, snap to edges, inhibit minimize/close/move, duplicate-launch prevention, ignore blank clicks, global hotkey; the right column holds the UI language selector and maintenance (rebuild icons, import/export backup). 'Rebuild Icons' clears the icon cache and reloads every button icon; buttons whose target file cannot be found show a red-X invalid icon."
+          },
+          {
+            "name": "Appearance",
+            "desc": "Four color themes (Fluent Dark, Fluent Light, Midnight Glass, Classic Retro), window opacity, UI scaling (50%~200%), preferred monitor, flat buttons."
+          },
+          {
+            "name": "Buttons & Groups",
+            "desc": "Customize grid rows and columns (up to 15 rows × 25 cols), expand slots, and set tab position across all 4 borders."
+          },
+          {
+            "name": "Fonts",
+            "desc": "Individual font family, size, and bold/italic/underline styling for button captions, tooltips, and group tabs."
+          },
+          {
+            "name": "Sounds",
+            "desc": "Six sound events (Button Launch, Connect Network, Disconnect Network, Switch Group, Drop Object, Button Operation); each can be None / built-in default / custom WAV with test playback."
+          },
+          {
+            "name": "Folders",
+            "desc": "Five default folders used by the file pickers: commands, parameters, icons, sounds and backups (each can be the default or a custom path)."
+          },
+          {
+            "name": "Network",
+            "desc": "Network dial-up redial settings: redial interval in seconds (0 = no wait) and maximum redial attempts (0 = unlimited)."
+          },
+          {
+            "name": "Protection",
+            "desc": "Set an admin password; with \"Protect changes\" enabled, changing settings or button properties requires the password, and with \"Protect closing\" enabled, exiting requires it. Config menus and drag-and-drop can be kept available."
+          }
+        ]
+      },
+      "i18n": {
+        "title": "5. Multi-Language & Pure English Backup Rules",
+        "subtitle": "Global internationalization and cross-system compatibility standards",
+        "desc": "QuickLaunch Win11 features a powerful dynamic Loc i18n engine across all dialogs, menus, submenus, button properties, and documentation.",
+        "rules": [
+          {
+            "title": "10 Full Languages Supported",
+            "desc": "English (en), Simplified Chinese (zh-CN), Traditional Chinese (zh-TW), Japanese (ja), Korean (ko), Spanish (es), French (fr), Russian (ru), Portuguese (pt), German (de)."
+          },
+          {
+            "title": "Auto OS Language Detection",
+            "desc": "When set to 'Auto', the application inspects the current Windows user culture and instantly applies the most accurate matching locale."
+          },
+          {
+            "title": "Pure English Backup Naming",
+            "desc": "Exported backup files follow a strict pure English naming convention: QuickLaunch_Backup_yyyyMMdd_HHmmss.reg, completely eliminating cross-locale encoding issues."
+          },
+          {
+            "title": "Safe Filter Validation",
+            "desc": "Import and Export dialogs employ strictly paired OpenFileDialog filters with built-in error interception and localized error dialogs."
+          }
+        ]
+      },
+      "actions": {
+        "title": "6. 11 Built-in System Actions",
+        "subtitle": "One-click shortcuts for essential Windows management and power operations",
+        "table": [
+          {
+            "id": "1",
+            "name": "Screen Saver",
+            "en": "Screen Saver",
+            "desc": "Activate screen saver"
+          },
+          {
+            "id": "2",
+            "name": "Run Dialog",
+            "en": "Run Dialog",
+            "desc": "Display Windows Run dialog"
+          },
+          {
+            "id": "3",
+            "name": "Control Panel",
+            "en": "Control Panel",
+            "desc": "Open Windows Control Panel"
+          },
+          {
+            "id": "4",
+            "name": "Add/Remove Programs",
+            "en": "Add/Remove Programs",
+            "desc": "Open Programs and Features (appwiz.cpl)"
+          },
+          {
+            "id": "5",
+            "name": "Lock Computer",
+            "en": "Lock Computer",
+            "desc": "Lock computer immediately"
+          },
+          {
+            "id": "6",
+            "name": "Log Off",
+            "en": "Log Off",
+            "desc": "Log off current Windows user"
+          },
+          {
+            "id": "7",
+            "name": "Shut Down",
+            "en": "Shut Down",
+            "desc": "Shut down immediately (shutdown /s /t 0)"
+          },
+          {
+            "id": "8",
+            "name": "Restart",
+            "en": "Restart",
+            "desc": "Restart immediately (shutdown /r /t 0)"
+          },
+          {
+            "id": "9",
+            "name": "Sleep",
+            "en": "Sleep",
+            "desc": "Enter low-power sleep state"
+          },
+          {
+            "id": "10",
+            "name": "Hibernate",
+            "en": "Hibernate",
+            "desc": "Suspend to disk"
+          },
+          {
+            "id": "11",
+            "name": "Turn Off Monitor",
+            "en": "Turn Off Monitor",
+            "desc": "Turn off the display immediately via system broadcast (move the mouse to wake)"
+          }
+        ]
+      },
+      "faq": {
+        "title": "7. Hotkeys & Frequently Asked Questions (FAQ)",
+        "subtitle": "Everyday shortcuts and troubleshooting tips",
+        "hotkeys": [
+          {
+            "key": "F1",
+            "desc": "Press F1 anywhere to open this multi-language documentation"
+          },
+          {
+            "key": "Ctrl + Tab",
+            "desc": "Quickly advance clockwise to the next group"
+          },
+          {
+            "key": "Ctrl + Shift + Tab",
+            "desc": "Quickly cycle counter-clockwise to the previous group"
+          },
+          {
+            "key": "Ctrl + Wheel",
+            "desc": "Smoothly adjust UI scaling between 50% and 200%"
+          },
+          {
+            "key": "Esc",
+            "desc": "Cancel Copy, Swap, or Arrange operations, or close active dialogs"
+          },
+          {
+            "key": "Alt + Click",
+            "desc": "Quickly open Button Properties for the selected slot"
+          }
+        ],
+        "faqs": [
+          {
+            "q": "Q: How do I enable auto-start on Windows boot?",
+            "a": "A: Check 'Run on Windows startup' under Preferences -> General. It registers an entry in HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Run."
+          },
+          {
+            "q": "Q: Why do some elevated programs fail to start after drag & drop?",
+            "a": "A: If a program requires administrator privileges, enable 'Run as Administrator / Other User' in Button Properties, or configure QuickLaunch.exe to run as admin."
+          },
+          {
+            "q": "Q: How do I import old configurations into this version?",
+            "a": "A: QuickLaunch automatically migrates legacy settings from Software\\TurboLaunch. You can also manually import backup files via Preferences -> General -> Restore Backup."
+          }
+        ]
+      }
+    }
+  },
+  "zh-TW": {
+    "meta": {
+      "langName": "🇭🇰 繁體中文 (Traditional Chinese)",
+      "pageTitle": "QuickLaunch Win11 - 使用者說明文件與操作指南",
+      "brand": "QuickLaunch Win11",
+      "badge": "v2.0 官方文件",
+      "subtitle": "專為 Windows 11 打造的現代化桌面超級工具列與極速啟動器",
+      "searchPlaceholder": "搜尋功能、快速鍵、系統操作 (例如: 關閉螢幕, 縮放, 備份)...",
+      "navTitle": "快速導航",
+      "themeToggle": "切換深淺模式",
+      "footer": "© 2026 QuickLaunch Win11 團隊. 完全相容經典版本設定與備份. 原生 64 位元高效能建構."
+    },
+    "nav": [
+      {
+        "id": "intro",
+        "icon": "🚀",
+        "title": "1. 快速入門與概述"
+      },
+      {
+        "id": "gestures",
+        "icon": "🖱️",
+        "title": "2. 滑鼠手勢與日常互動"
+      },
+      {
+        "id": "inhibit",
+        "icon": "🛡️",
+        "title": "3. 按鈕隱藏與安全保護"
+      },
+      {
+        "id": "prefs",
+        "icon": "⚙️",
+        "title": "4. 偏好設定 (8大Tab解析)"
+      },
+      {
+        "id": "i18n",
+        "icon": "🌐",
+        "title": "5. 多語言與純英文備份規範"
+      },
+      {
+        "id": "actions",
+        "icon": "⚡",
+        "title": "6. 11大系統級捷徑操作"
+      },
+      {
+        "id": "faq",
+        "icon": "❓",
+        "title": "7. 常用快速鍵與常見問題"
+      }
+    ],
+    "sections": {
+      "intro": {
+        "title": "1. 快速入門與概述",
+        "subtitle": "Windows 11 原生現代化桌面啟動器與系統超級工具列",
+        "desc": "QuickLaunch Win11 是一款專為 Windows 11 深度打造的高效能桌面啟動器與工具列，完整復刻經典工具列的核心功能，同時全面導入 64 位元原生多執行緒架構、四套現代配色主題與 10 國語言國際化體系。",
+        "cards": [
+          {
+            "icon": "⚡",
+            "title": "原生 64 位元高效能",
+            "desc": "基於 .NET Framework 原生 x64 建構，內建記憶體智慧精簡機制，工作集自動最佳化至 15MB 以內，長久執行輕巧流暢。"
+          },
+          {
+            "icon": "🎨",
+            "title": "四套主題與圓角視覺",
+            "desc": "提供 Fluent Dark、Fluent Light、Midnight Glass 及 Classic Retro 四套配色主題，支援整體不透明度調節、圓角視窗與扁平按鈕。"
+          },
+          {
+            "icon": "📂",
+            "title": "拖曳即用零門檻",
+            "desc": "從桌面、檔案總管或瀏覽器直接將任意程式、檔案、資料夾或網址捷徑拖曳至按鈕槽位即可瞬間完成設定。"
+          },
+          {
+            "icon": "🚀",
+            "title": "多群組極速切換",
+            "desc": "支援最多 25 個獨立群組，群組標籤支援上、下、左、右四向自由佈局，毫秒級無感知切換。"
+          }
+        ]
+      },
+      "gestures": {
+        "title": "2. 滑鼠手勢與日常互動邏輯",
+        "subtitle": "精心設計的效率手勢，讓桌面管理行雲流水",
+        "items": [
+          {
+            "badge": "按兩下",
+            "title": "按兩下標題列上捲/展開",
+            "desc": "按兩下主視窗頂部標題列，可在完整視窗與極簡上捲列之間極速切換。"
+          },
+          {
+            "badge": "防誤觸",
+            "title": "自動上捲防誤觸機制",
+            "desc": "視窗自動上捲後，滑鼠掠過不會誤觸發展開；唯有在明確點擊上捲條或拖曳檔案至上捲條時，視窗才會平滑恢復展開。"
+          },
+          {
+            "badge": "滾輪",
+            "title": "Ctrl + 滾輪無級縮放",
+            "desc": "按住 Ctrl 鍵並在主介面任意位置滾動滑鼠滾輪，可在 50% 至 200% 之間即時無級縮放整個軟體介面，高解析度螢幕適配極佳。"
+          },
+          {
+            "badge": "吸附",
+            "title": "螢幕邊緣智慧磁吸",
+            "desc": "拖動主介面靠近螢幕上、下、左、右邊緣時，視窗將自動吸附對齊，支援貼邊自動隱藏。"
+          },
+          {
+            "badge": "排布",
+            "title": "複製、互換與插入排列",
+            "desc": "右鍵按鈕可進行複製、交換或排列操作；點擊操作橫幅引導下的目標位置即可完成，按 Esc 鍵隨時安全退出。"
+          },
+          {
+            "badge": "單擊",
+            "title": "Ctrl + 單擊：開啟所在資料夾",
+            "desc": "按住 Ctrl 並單擊已設定的程式按鈕，將在檔案總管中開啟並選取該程式（或按鈕設定的工作目錄）。"
+          },
+          {
+            "badge": "單擊",
+            "title": "Shift + 單擊：最小化啟動",
+            "desc": "按住 Shift 並單擊已設定的程式按鈕，以最小化視窗方式啟動目標程式。"
+          },
+          {
+            "badge": "拖放",
+            "title": "向按鈕拖入檔案",
+            "desc": "把檔案拖到已設定的程式按鈕上：若按鈕勾選了「拖放執行」，檔案路徑會作為命令列參數傳給該程式；若目標是資料夾按鈕，則詢問複製或移動檔案。"
+          },
+          {
+            "badge": "快速鍵",
+            "title": "全域快速鍵與多顯示器",
+            "desc": "在【偏好設定】->【一般】可設定全域喚出快速鍵（預設 Ctrl+Alt+Q），並可勾選「顯示在滑鼠位置」讓視窗喚出時置中於滑鼠所在顯示器。"
+          }
+        ]
+      },
+      "inhibit": {
+        "title": "3. 控制按鈕隱藏規則與安全保護機制",
+        "subtitle": "防止意外關閉或誤觸退出，打造堅如磐石的常駐工作台",
+        "items": [
+          {
+            "badge": "隱藏",
+            "title": "隱藏最小化按鈕",
+            "desc": "在【偏好設定】中開啟「停用最小化按鈕」後，主視窗右上角的最小化按鈕將被徹底隱藏，標題列佈局緊湊美觀。"
+          },
+          {
+            "badge": "保護",
+            "title": "隱藏關閉按鈕",
+            "desc": "開啟「停用關閉按鈕」後，右上角的關閉按鈕將自動隱藏，徹底杜絕在日常多工操作中誤點關閉導致常駐退出的意外。"
+          },
+          {
+            "badge": "密碼",
+            "title": "偏好設定密碼保護",
+            "desc": "可在【保護】標籤頁中設定獨立管理密碼。開啟後，開啟偏好設定、修改按鈕屬性或退出程式均需輸入正確密碼校驗。"
+          },
+          {
+            "badge": "標題列",
+            "title": "三種標題欄呈現模式",
+            "desc": "支援「正常標題欄」、「迷你標題欄」與「完全隱藏標題欄（極簡模式）」三種呈現方式。可透過主選單「切換標題欄顯示」在正常與隱藏之間一鍵切換；迷你標題欄可在匯入的設定檔或登錄檔中設定。"
+          },
+          {
+            "badge": "移動",
+            "title": "禁止移動視窗",
+            "desc": "在【參數設定】->【一般】勾選「禁止移動」後，拖曳標題列或狀態列不會移動視窗；按住 Ctrl 拖曳可臨時移動。"
+          }
+        ]
+      },
+      "prefs": {
+        "title": "4. 偏好設定 (Preferences) 8 大標籤頁全解析",
+        "subtitle": "八大專屬設定面板，支援全部設定的個人化調優",
+        "tabs": [
+          {
+            "name": "一般 (General)",
+            "desc": "開機自啟、總在最前、貼邊吸附、禁止最小化/關閉/移動、防止重複啟動同一程式、忽略空白點擊、全域快速鍵；右欄含介面多語言與維護備份（重建圖示、匯入備份、備份匯出）。 「重建圖示」會清空圖示快取並重新讀取全部按鈕圖示，找不到目標檔案的按鈕顯示紅叉無效圖示。"
+          },
+          {
+            "name": "外觀 (Appearance)",
+            "desc": "四套配色主題（Fluent Dark、Fluent Light、Midnight Glass、Classic Retro）、整體不透明度、介面縮放 (50%~200%)、首選顯示器、扁平按鈕。"
+          },
+          {
+            "name": "按鈕與群組 (Buttons & Groups)",
+            "desc": "支援自訂網格行列（最高 15 列 × 25 欄）、擴充按鈕槽位，設定群組數量與四向標籤位置。"
+          },
+          {
+            "name": "字型 (Fonts)",
+            "desc": "按鈕表面標題、狀態列提示與群組標籤各自獨立的字型、字號與粗體/斜體/底線自訂。"
+          },
+          {
+            "name": "聲音 (Sounds)",
+            "desc": "6 個互動音效事件（啟動按鈕、連線網路、中斷網路、切換群組、拖放物件、按鈕操作），每個事件可設為 無 / 預設內建 / 自訂 WAV 並試聽。"
+          },
+          {
+            "name": "資料夾 (Folders)",
+            "desc": "為檔案選擇對話方塊設定五類預設目錄：命令、參數、圖示、聲音、備份（可分別選擇「預設」或自訂路徑）。"
+          },
+          {
+            "name": "網路 (Network)",
+            "desc": "網路撥號重撥設定：重撥間隔（秒，0 = 不等待）與最大重撥次數（0 = 無限次）。"
+          },
+          {
+            "name": "保護 (Protection)",
+            "desc": "設定管理密碼；開啟「變更設定保護」後修改設定或按鈕屬性需輸入密碼，開啟「關閉保護」後結束程式需輸入密碼；可保留設定選單與拖放支援。"
+          }
+        ]
+      },
+      "i18n": {
+        "title": "5. 多語言切換與備份匯出國際化規則",
+        "subtitle": "多語言國際化體系與跨平台無亂碼備份規範",
+        "desc": "QuickLaunch Win11 內建強大的 Loc 動態本地化引擎，涵蓋所有介面元素、各級滑鼠右鍵選單、次級子選單、按鈕屬性與說明文件。",
+        "rules": [
+          {
+            "title": "10 國語言無縫切換",
+            "desc": "完整支援：繁體中文 (zh-TW)、簡體中文 (zh-CN)、英語 (en)、日語 (ja)、韓語 (ko)、西班牙語 (es)、法語 (fr)、俄語 (ru)、葡萄牙語 (pt)、德語 (de)。"
+          },
+          {
+            "title": "系統自動比對策略 (Auto)",
+            "desc": "預設選擇「自動 (Auto)」模式時，軟體將即時感知 Windows 作業系統的地區與語言偏好，自動比對呈現最佳本地化介面。"
+          },
+          {
+            "title": "純英文備份匯出規範",
+            "desc": "設定備份匯出檔名採用純英文規範產生：形如 QuickLaunch_Backup_20261220_120000.reg，徹底消除跨語言或非 Unicode 作業系統下的編碼亂碼風險。"
+          },
+          {
+            "title": "合規篩選器與安全容錯",
+            "desc": "匯入/匯出採用嚴格成對的檔案篩選器標準，攔截無效檔案格式並提供多語言自訂彈跳視窗提示，杜絕任何程式崩潰。"
+          }
+        ]
+      },
+      "actions": {
+        "title": "6. 11 大系統級捷徑操作",
+        "subtitle": "一鍵觸發常用 Windows 運維與電源管理操作",
+        "table": [
+          {
+            "id": "1",
+            "name": "螢幕保護",
+            "en": "Screen Saver",
+            "desc": "啟動螢幕保護裝置"
+          },
+          {
+            "id": "2",
+            "name": "執行程式",
+            "en": "Run Dialog",
+            "desc": "顯示 Windows「執行」對話方塊"
+          },
+          {
+            "id": "3",
+            "name": "控制台",
+            "en": "Control Panel",
+            "desc": "開啟 Windows 控制台"
+          },
+          {
+            "id": "4",
+            "name": "新增/移除程式",
+            "en": "Add/Remove Programs",
+            "desc": "開啟「程式和功能」"
+          },
+          {
+            "id": "5",
+            "name": "鎖定電腦",
+            "en": "Lock Computer",
+            "desc": "立即鎖定電腦 (LockWorkStation)"
+          },
+          {
+            "id": "6",
+            "name": "登出",
+            "en": "Log Off",
+            "desc": "登出目前 Windows 使用者"
+          },
+          {
+            "id": "7",
+            "name": "關閉電腦",
+            "en": "Shut Down",
+            "desc": "關閉電腦電源"
+          },
+          {
+            "id": "8",
+            "name": "重新啟動",
+            "en": "Restart",
+            "desc": "重新啟動電腦"
+          },
+          {
+            "id": "9",
+            "name": "睡眠",
+            "en": "Sleep",
+            "desc": "進入節電睡眠狀態"
+          },
+          {
+            "id": "10",
+            "name": "休眠",
+            "en": "Hibernate",
+            "desc": "將目前操作儲存至硬碟"
+          },
+          {
+            "id": "11",
+            "name": "關閉螢幕",
+            "en": "Turn Off Monitor",
+            "desc": "關閉顯示器電源/黑屏省電待命"
+          }
+        ]
+      },
+      "faq": {
+        "title": "7. 常用快速鍵與常見問題 (FAQ)",
+        "subtitle": "高頻快速鍵清單與疑難問題解決方案",
+        "hotkeys": [
+          {
+            "key": "F1",
+            "desc": "在任何位置按下即可直接開啟本多語言說明文件"
+          },
+          {
+            "key": "Ctrl + Tab",
+            "desc": "按順時針方向快速切換至下一個群組"
+          },
+          {
+            "key": "Ctrl + Shift + Tab",
+            "desc": "按逆時針方向快速切換至上一個群組"
+          },
+          {
+            "key": "Ctrl + 滾輪",
+            "desc": "在主介面任意位置平滑調整 UI 縮放比例 (50%~200%)"
+          },
+          {
+            "key": "Esc",
+            "desc": "退出複製、交換、排列操作，或關閉目前彈跳視窗"
+          },
+          {
+            "key": "Alt + 單擊槽位",
+            "desc": "快速開啟選定槽位目標的屬性對話方塊"
+          }
+        ],
+        "faqs": [
+          {
+            "q": "Q: 軟體如何實現開機自動啟動？",
+            "a": "A: 在【偏好設定】->【一般】中勾選「Windows 啟動時自動執行」即可，系統將在 HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Run 中寫入標準啟動項目。"
+          },
+          {
+            "q": "Q: 為什麼部分系統管理員權限程式拖曳後無法正常啟動？",
+            "a": "A: 如果目標程式以管理員權限安裝或需要 UAC 權限提升，請在按鈕屬性中勾選「使用其他帳戶/管理員執行」，或右鍵 QuickLaunch.exe 屬性設定為以管理員權限執行。"
+          },
+          {
+            "q": "Q: 如何將老版本的設定匯入新版？",
+            "a": "A: QuickLaunch 啟動時會自動讀取並平滑遷移登錄檔老鍵 Software\\TurboLaunch 中的全部歷史槽位與群組，亦可透過【偏好設定】->【一般】->【匯入備份...】匯入 .reg 備份檔案。"
+          }
+        ]
+      }
+    }
+  },
+  "ja": {
+    "meta": {
+      "langName": "🇯🇵 日本語 (Japanese)",
+      "pageTitle": "QuickLaunch Win11 - ユーザーヘルプ＆ドキュメント",
+      "brand": "QuickLaunch Win11",
+      "badge": "v2.0 公式ガイド",
+      "subtitle": "Windows 11 向けモダンデスクトップツールバー＆高速ランチャー",
+      "searchPlaceholder": "機能、ショートカット、操作を検索 (例: 画面オフ, スケーリング, バックアップ)...",
+      "navTitle": "目次ナビゲーション",
+      "themeToggle": "テーマ切り替え",
+      "footer": "© 2026 QuickLaunch Win11 Team. 以前のバージョンと完全互換. ネイティブ 64 ビットビルド."
+    },
+    "nav": [
+      {
+        "id": "intro",
+        "icon": "🚀",
+        "title": "1. クイックスタートと概要"
+      },
+      {
+        "id": "gestures",
+        "icon": "🖱️",
+        "title": "2. マウスジェスチャーと操作ロジック"
+      },
+      {
+        "id": "inhibit",
+        "icon": "🛡️",
+        "title": "3. ボタン非表示と保護ルール"
+      },
+      {
+        "id": "prefs",
+        "icon": "⚙️",
+        "title": "4. 環境設定ガイド (8つのタブ)"
+      },
+      {
+        "id": "i18n",
+        "icon": "🌐",
+        "title": "5. 多言語＆純英語バックアップ仕様"
+      },
+      {
+        "id": "actions",
+        "icon": "⚡",
+        "title": "6. 11種類のシステム操作"
+      },
+      {
+        "id": "faq",
+        "icon": "❓",
+        "title": "7. ショートカットとよくある質問"
+      }
+    ],
+    "sections": {
+      "intro": {
+        "title": "1. クイックスタートと概要",
+        "subtitle": "Windows 11 のためのネイティブ＆モダンなデスクトップランチャー",
+        "desc": "QuickLaunch Win11 は、Windows 11 専用にゼロから設計された高性能デスクトップツールバーです。従来の直感的な操作感と設定データを100%継承しながら、ネイティブ 64 ビットアーキテクチャ、4つのモダンカラーテーマ、10カ国の多言語UIを搭載しています。",
+        "cards": [
+          {
+            "icon": "⚡",
+            "title": "ネイティブ 64 ビット",
+            "desc": "x64 ネイティブ実行と自動ワーキングセット最適化により、常時 15MB 以下の極小メモリ占有率を実現。"
+          },
+          {
+            "icon": "🎨",
+            "title": "4テーマと角丸デザイン",
+            "desc": "Fluent Dark、Fluent Light、Midnight Glass、Classic Retro の4テーマ。不透明度調整、角丸ウィンドウ、フラットボタンに対応。"
+          },
+          {
+            "icon": "📂",
+            "title": "簡単ドラッグ＆ドロップ",
+            "desc": "エクスプローラーやデスクトップからファイル、フォルダ、アプリ、URLをスロットへ落とすだけで即座に登録。"
+          },
+          {
+            "icon": "🚀",
+            "title": "グループの瞬間切り替え",
+            "desc": "最大 25 の独立グループをタブ（上下左右配置対応）で遅延なく超高速にスイッチ可能。"
+          }
+        ]
+      },
+      "gestures": {
+        "title": "2. マウスジェスチャーと操作ロジック",
+        "subtitle": "日常の操作をスムーズにする直感的な効率ジェスチャー",
+        "items": [
+          {
+            "badge": "ダブルクリック",
+            "title": "タイトルバーをダブルクリックで折りたたみ/展開",
+            "desc": "上部のタイトルバーをダブルクリックするだけで、全画面展開とコンパクトなバー表示を切り替えられます。"
+          },
+          {
+            "badge": "誤作動防止",
+            "title": "折りたたみ時の誤展開防止",
+            "desc": "折りたたみバー上をマウスが通過しても誤って展開しません。バーを直接クリックするか、ファイルをドロップした時のみスムーズに展開します。"
+          },
+          {
+            "badge": "ホイール",
+            "title": "Ctrl + ホイールで無段階スケーリング",
+            "desc": "Ctrlキーを押しながらマウスホイールを回転させると、UI全体を 50% から 200% まで無段階に拡大縮小できます。"
+          },
+          {
+            "badge": "吸着",
+            "title": "画面端への自動マグネット吸着",
+            "desc": "ウィンドウを画面の端（上下左右）に近づけると自動的に整列吸着し、自動隠蔽モードもサポートします。"
+          },
+          {
+            "badge": "整理",
+            "title": "複製・入れ替え・整列配置",
+            "desc": "スロットを右クリックして複製や交換を選択し、ガイドバナーの指示に従って対象スロットをクリックするだけで直感的に配置変更できます。"
+          },
+          {
+            "badge": "クリック",
+            "title": "Ctrl + クリック：格納フォルダーを開く",
+            "desc": "Ctrl キーを押しながら設定済みのプログラムボタンをクリックすると、エクスプローラーでそのプログラム（または作業ディレクトリ）を開いて選択します。"
+          },
+          {
+            "badge": "クリック",
+            "title": "Shift + クリック：最小化で起動",
+            "desc": "Shift キーを押しながらプログラムボタンをクリックすると、対象プログラムを最小化状態で起動します。"
+          },
+          {
+            "badge": "ドロップ",
+            "title": "ボタンへのファイルドロップ",
+            "desc": "設定済みプログラムボタンにファイルをドロップすると、「ドロップして実行」が有効な場合はファイルパスがコマンドライン引数として渡されます。フォルダーボタンの場合はコピーか移動かを確認します。"
+          },
+          {
+            "badge": "ホットキー",
+            "title": "グローバルホットキーとマルチモニター",
+            "desc": "【環境設定】->【全般】でグローバル呼出ホットキー（既定 Ctrl+Alt+Q）を設定でき、「マウス位置に表示」を有効にするとカーソルがあるモニターの中央に表示します。"
+          }
+        ]
+      },
+      "inhibit": {
+        "title": "3. 制御ボタンの非表示と安全保護ルール",
+        "subtitle": "誤操作による終了を防ぎ、確実な常駐環境を実現",
+        "items": [
+          {
+            "badge": "非表示",
+            "title": "最小化ボタンの非表示",
+            "desc": "設定で「最小化ボタンを無効化」をオンにすると、右上の最小化ボタンが完全に非表示になりスッキリしたデザインになります。"
+          },
+          {
+            "badge": "保護",
+            "title": "閉じるボタンの非表示",
+            "desc": "「閉じるボタンを無効化」を有効にすることで、マルチタスク中の誤クリックによるアプリ終了を未然に防止します。"
+          },
+          {
+            "badge": "パスワード",
+            "title": "環境設定のパスワード保護",
+            "desc": "【保護】タブでパスワードを設定すると、設定の変更やボタン属性の編集、アプリの終了時にパスワード確認が要求されます。"
+          },
+          {
+            "badge": "タイトルバー",
+            "title": "3 種類のタイトルバー表示モード",
+            "desc": "「通常」「ミニ」「非表示（ミニマルモード）」の 3 種類に対応。メインメニューの「タイトルバー表示切り替え」で通常と非表示をワンクリックで切り替えられます。ミニタイトルバーはインポートした設定ファイルまたはレジストリで設定できます。"
+          },
+          {
+            "badge": "移動",
+            "title": "ウィンドウ移動の禁止",
+            "desc": "【環境設定】->【全般】で「移動を禁止」を有効にすると、タイトルバーやステータスバーをドラッグしても移動しません。Ctrl キーを押しながらドラッグすると一時的に移動できます。"
+          }
+        ]
+      },
+      "prefs": {
+        "title": "4. 環境設定 (Preferences) 8 つのタブ全解説",
+        "subtitle": "あらゆるニーズに応える充実のカスタマイズ機能",
+        "tabs": [
+          {
+            "name": "全般 (General)",
+            "desc": "自動起動、常に最前面、画面端スナップ、最小化/閉じる/移動の禁止、同一プログラムの重複起動防止、空白クリック無視、グローバルホットキー。右欄に言語切替とメンテナンス（アイコン再構築・バックアップの入出力）。 「アイコン再構築」はアイコンキャッシュをクリアして全ボタンのアイコンを再読み込みし、対象ファイルが見つからないボタンには赤い×の無効アイコンを表示します。"
+          },
+          {
+            "name": "外観 (Appearance)",
+            "desc": "4つのカラーテーマ（Fluent Dark / Fluent Light / Midnight Glass / Classic Retro）、不透明度、UI スケール (50%~200%)、優先モニター、フラットボタン。"
+          },
+          {
+            "name": "ボタンとグループ (Buttons & Groups)",
+            "desc": "最大 15行 × 25列のグリッド拡張、グループ数の増減、4方向のタブ位置設定。"
+          },
+          {
+            "name": "フォント (Fonts)",
+            "desc": "ボタンのテキスト、状態表示、グループタブそれぞれ個別のフォントファミリ、サイズ、装飾指定。"
+          },
+          {
+            "name": "サウンド (Sounds)",
+            "desc": "6 つのイベント音（ボタン起動、ネットワーク接続、ネットワーク切断、グループ切り替え、ドロップ、ボタン操作）。各イベントは なし / 既定 / カスタム WAV を選択でき、試聴も可能です。"
+          },
+          {
+            "name": "フォルダ (Folders)",
+            "desc": "ファイル選択ダイアログで使う 5 種類の既定フォルダー（コマンド、引数、アイコン、サウンド、バックアップ）。それぞれ既定または任意のパスを選べます。"
+          },
+          {
+            "name": "ネットワーク (Network)",
+            "desc": "ネットワークダイヤルの再ダイヤル設定：間隔（秒、0 = 待機なし）と最大回数（0 = 無制限）。"
+          },
+          {
+            "name": "保護 (Protection)",
+            "desc": "管理パスワードを設定します。「変更の保護」を有効にすると設定やボタンプロパティの変更に、「終了の保護」を有効にするとアプリ終了時にパスワードが必要になります。設定メニューとドラッグ＆ドロップは維持できます。"
+          }
+        ]
+      },
+      "i18n": {
+        "title": "5. 多言語切り替えと純英語バックアップ仕様",
+        "subtitle": "グローバルな多言語対応と文字化けのない安全なバックアップ",
+        "desc": "QuickLaunch Win11 は強力な多言語エンジン Loc を内蔵しており、すべてのUI、右クリックメニュー、属性設定、ヘルプドキュメントが完全にローカライズされます。",
+        "rules": [
+          {
+            "title": "10カ国語のシームレスな切り替え",
+            "desc": "日本語 (ja)、英語 (en)、簡体字中国語 (zh-CN)、繁体字中国語 (zh-TW)、韓国語 (ko)、スペイン語 (es)、フランス語 (fr)、ロシア語 (ru)、ポルトガル語 (pt)、ドイツ語 (de) に対応。"
+          },
+          {
+            "title": "OS 言語の自動検出 (Auto)",
+            "desc": "「自動」を選択すると、Windows のシステム言語環境を自動判別し、最適な言語で表示します。"
+          },
+          {
+            "title": "純英語バックアップファイル名",
+            "desc": "設定のエクスポート時は QuickLaunch_Backup_yyyyMMdd_HHmmss.reg という英数字のみのファイル名を生成し、異なる言語環境間での文字化けを完全に防止します。"
+          },
+          {
+            "title": "堅牢なフィルタとエラーハンドリング",
+            "desc": "インポート/エクスポートダイアログは標準的なペアフィルタを採用し、不正なファイルや予期せぬ例外を安全に処理します。"
+          }
+        ]
+      },
+      "actions": {
+        "title": "6. 11種類のシステムショートカット操作",
+        "subtitle": "日常の Windows メンテナンスと電源管理をワンクリックで実行",
+        "table": [
+          {
+            "id": "1",
+            "name": "スクリーンセーバー",
+            "en": "Screen Saver",
+            "desc": "画面保護を起動"
+          },
+          {
+            "id": "2",
+            "name": "ファイル名を指定して実行",
+            "en": "Run Dialog",
+            "desc": "Windows の実行ダイアログ"
+          },
+          {
+            "id": "3",
+            "name": "コントロール パネル",
+            "en": "Control Panel",
+            "desc": "Windows の設定画面を開く"
+          },
+          {
+            "id": "4",
+            "name": "プログラムの追加と削除",
+            "en": "Add/Remove Programs",
+            "desc": "アプリと機能を開く"
+          },
+          {
+            "id": "5",
+            "name": "コンピュータのロック",
+            "en": "Lock Computer",
+            "desc": "ワークステーションを即座にロック"
+          },
+          {
+            "id": "6",
+            "name": "サインアウト",
+            "en": "Log Off",
+            "desc": "現在のユーザーをログオフ"
+          },
+          {
+            "id": "7",
+            "name": "シャットダウン",
+            "en": "Shut Down",
+            "desc": "PC の電源を切る"
+          },
+          {
+            "id": "8",
+            "name": "再起動",
+            "en": "Restart",
+            "desc": "コンピュータを再起動"
+          },
+          {
+            "id": "9",
+            "name": "スリープ",
+            "en": "Sleep",
+            "desc": "省電力スリープ状態に移行"
+          },
+          {
+            "id": "10",
+            "name": "休止状態",
+            "en": "Hibernate",
+            "desc": "作業内容をハードディスクに退避"
+          },
+          {
+            "id": "11",
+            "name": "画面オフ",
+            "en": "Turn Off Monitor",
+            "desc": "ディスプレイの電源を切って省電力"
+          }
+        ]
+      },
+      "faq": {
+        "title": "7. ショートカットキーとよくある質問 (FAQ)",
+        "subtitle": "高効率ショートカット一覧とトラブルシューティング",
+        "hotkeys": [
+          {
+            "key": "F1",
+            "desc": "どこからでも本多言語ヘルプドキュメントを表示"
+          },
+          {
+            "key": "Ctrl + Tab",
+            "desc": "時計回りに次のグループへ瞬時に切り替え"
+          },
+          {
+            "key": "Ctrl + Shift + Tab",
+            "desc": "反時計回りに前のグループへ切り替え"
+          },
+          {
+            "key": "Ctrl + ホイール",
+            "desc": "メインUIのスケーリングを 50%〜200% で無段階調整"
+          },
+          {
+            "key": "Esc",
+            "desc": "複製・移動・整列モードを安全にキャンセル、またはダイアログを閉じる"
+          },
+          {
+            "key": "Alt + シングルクリック",
+            "desc": "選択したスロットのボタン属性ダイアログを素早く開く"
+          }
+        ],
+        "faqs": [
+          {
+            "q": "Q: Windows 起動時に自動で立ち上げるには？",
+            "a": "A: 【環境設定】->【全般】の「Windows 起動時に自動実行」にチェックを入れてください。"
+          },
+          {
+            "q": "Q: 管理者権限が必要なアプリが起動しない場合は？",
+            "a": "A: ボタン属性ダイアログで「管理者として実行／別のユーザー」にチェックを入れるか、QuickLaunch.exe 自体を管理者として実行してください。"
+          },
+          {
+            "q": "Q: 以前のバージョンの設定を引き継ぐには？",
+            "a": "A: 起動時に旧レジストリ（Software\\TurboLaunch）から自動移行されます。また、【環境設定】->【全般】->【バックアップの復元...】から .reg ファイルを取り込むことも可能です。"
+          }
+        ]
+      }
+    }
+  },
+  "ko": {
+    "meta": {
+      "langName": "🇰🇷 한국어 (Korean)",
+      "pageTitle": "QuickLaunch Win11 - 사용자 도움말 및 설명서",
+      "brand": "QuickLaunch Win11",
+      "badge": "v2.0 공식 가이드",
+      "subtitle": "Windows 11용 모던 데스크톱 슈퍼 툴바 및 빠른 실행기",
+      "searchPlaceholder": "기능, 단축키, 시스템 작업 검색 (예: 화면 끄기, 배율, 백업)...",
+      "navTitle": "목차 탐색",
+      "themeToggle": "테마 전환",
+      "footer": "© 2026 QuickLaunch Win11 Team. 이전 버전 완벽 호환. 네이티브 64비트 고성능 빌드."
+    },
+    "nav": [
+      {
+        "id": "intro",
+        "icon": "🚀",
+        "title": "1. 시작하기 및 개요"
+      },
+      {
+        "id": "gestures",
+        "icon": "🖱️",
+        "title": "2. 마우스 제스처 및 상호 작용"
+      },
+      {
+        "id": "inhibit",
+        "icon": "🛡️",
+        "title": "3. 버튼 숨김 및 안전 보호"
+      },
+      {
+        "id": "prefs",
+        "icon": "⚙️",
+        "title": "4. 환경 설정 가이드 (8대 탭)"
+      },
+      {
+        "id": "i18n",
+        "icon": "🌐",
+        "title": "5. 다국어 및 순수 영문 백업 규칙"
+      },
+      {
+        "id": "actions",
+        "icon": "⚡",
+        "title": "6. 11대 시스템 바로 가기 작업"
+      },
+      {
+        "id": "faq",
+        "icon": "❓",
+        "title": "7. 단축키 및 자주 묻는 질문"
+      }
+    ],
+    "sections": {
+      "intro": {
+        "title": "1. 시작하기 및 개요",
+        "subtitle": "Windows 11을 위한 네이티브 모던 데스크톱 런처 및 툴바",
+        "desc": "QuickLaunch Win11은 Windows 11에 최적화된 고성능 데스크톱 슈퍼 툴바입니다. 이전 버전의 검증된 사용자 환경을 100% 보존하면서 네이티브 64비트 멀티스레드 구조, 4가지 모던 컬러 테마 및 10개국 다국어 인터페이스를 지원합니다.",
+        "cards": [
+          {
+            "icon": "⚡",
+            "title": "네이티브 64비트 성능",
+            "desc": "x64 네이티브 빌드와 지능형 메모리 절감 기술로 작업 메모리를 15MB 이하로 초경량 유지."
+          },
+          {
+            "icon": "🎨",
+            "title": "4가지 테마와 둥근 모서리",
+            "desc": "Fluent Dark, Fluent Light, Midnight Glass, Classic Retro 4가지 색상 테마와 투명도 조절, 둥근 창 모서리, 플랫 버튼을 지원합니다."
+          },
+          {
+            "icon": "📂",
+            "title": "간편한 드래그 앤 드롭",
+            "desc": "바탕화면이나 탐색기에서 앱, 문서, 폴더, URL을 슬롯에 끌어다 놓기만 하면 즉시 등록 완료."
+          },
+          {
+            "icon": "🚀",
+            "title": "초고속 그룹 전환",
+            "desc": "최대 25개 독립 그룹을 4방향 탭 레이아웃(상/하/좌/우)으로 지연 없이 즉각 전환 가능."
+          }
+        ]
+      },
+      "gestures": {
+        "title": "2. 마우스 제스처 및 상호 작용 로직",
+        "subtitle": "데스크톱 관리를 더욱 편리하게 만드는 고효율 제스처",
+        "items": [
+          {
+            "badge": "더블 클릭",
+            "title": "제목 표시줄 더블 클릭으로 접기/펼치기",
+            "desc": "상단 제목 표시줄을 더블 클릭하여 전체 창과 슬림한 롤업 바 사이를 빠르게 전환합니다."
+          },
+          {
+            "badge": "오작동 방지",
+            "title": "스마트 롤업 오작동 방지",
+            "desc": "접힌 상태에서 마우스가 스쳐 지나가도 펼쳐지지 않으며, 롤업 바를 직접 클릭하거나 파일을 드래그할 때만 부드럽게 복원됩니다."
+          },
+          {
+            "badge": "휠",
+            "title": "Ctrl + 휠 무단계 크기 조절",
+            "desc": "Ctrl 키를 누른 상태에서 마우스 휠을 굴려 50%부터 200%까지 UI 전체를 부드럽게 확대/축소할 수 있습니다."
+          },
+          {
+            "badge": "자석 흡착",
+            "title": "화면 가장자리 스마트 스냅",
+            "desc": "창을 화면의 가장자리(상/하/좌/우)에 가져가면 자석처럼 자동 정렬 흡착되며 가장자리 자동 숨김을 지원합니다."
+          },
+          {
+            "badge": "정리",
+            "title": "복사, 교환 및 정렬 배치",
+            "desc": "슬롯을 마우스 우클릭하여 복사나 교환을 선택하고 상단 안내 배너에 따라 대상 슬롯을 클릭하면 손쉽게 재배치됩니다."
+          },
+          {
+            "badge": "클릭",
+            "title": "Ctrl + 클릭: 포함 폴더 열기",
+            "desc": "Ctrl 키를 누른 채 설정된 프로그램 버튼을 클릭하면 탐색기에서 해당 프로그램(또는 작업 폴더)을 열어 선택합니다."
+          },
+          {
+            "badge": "클릭",
+            "title": "Shift + 클릭: 최소화 상태로 실행",
+            "desc": "Shift 키를 누른 채 프로그램 버튼을 클릭하면 대상 프로그램을 최소화 상태로 시작합니다."
+          },
+          {
+            "badge": "드롭",
+            "title": "버튼에 파일 끌어다 놓기",
+            "desc": "설정된 프로그램 버튼에 파일을 놓으면 '끌어다 놓고 실행'이 켜져 있을 때 파일 경로가 명령줄 인수로 전달됩니다. 폴더 버튼이면 복사 또는 이동 여부를 묻습니다."
+          },
+          {
+            "badge": "단축키",
+            "title": "전역 단축키 및 다중 모니터",
+            "desc": "【환경 설정】->【일반】에서 전역 호출 단축키(기본 Ctrl+Alt+Q)를 설정하고 '마우스 위치에 표시'를 켜면 커서가 있는 모니터 중앙에 창을 표시합니다."
+          }
+        ]
+      },
+      "inhibit": {
+        "title": "3. 컨트롤 버튼 숨김 규칙 및 보안 보호",
+        "subtitle": "실수로 인한 종료를 방지하고 견고한 작업 환경 제공",
+        "items": [
+          {
+            "badge": "숨김",
+            "title": "최소화 버튼 숨김",
+            "desc": "환경 설정에서 '최소화 버튼 비활성화'를 켜면 우측 상단의 최소화 버튼이 완전히 숨겨져 깔끔해집니다."
+          },
+          {
+            "badge": "보호",
+            "title": "닫기 버튼 숨김",
+            "desc": "'닫기 버튼 비활성화'를 활성화하면 닫기 버튼이 숨겨져 작업 중 실수로 앱이 종료되는 문제를 완벽 차단합니다."
+          },
+          {
+            "badge": "비밀번호",
+            "title": "환경 설정 비밀번호 보호",
+            "desc": "【보호】 탭에서 관리자 비밀번호를 설정하면 설정 변경, 슬롯 수정, 앱 종료 시 비밀번호 인증이 요구됩니다."
+          },
+          {
+            "badge": "제목 표시줄",
+            "title": "3가지 제목 표시줄 모드",
+            "desc": "\"일반\", \"미니\", \"숨김\"(미니멀 모드) 제목 표시줄을 지원합니다. 메인 메뉴의 \"제목 표시줄 전환\"으로 일반과 숨김을 원클릭 전환할 수 있으며, 미니 제목 표시줄은 가져온 구성 파일 또는 레지스트리에서 설정할 수 있습니다."
+          },
+          {
+            "badge": "이동",
+            "title": "창 이동 금지",
+            "desc": "【환경 설정】->【일반】에서 '이동 금지'를 켜면 제목 표시줄이나 상태 표시줄을 드래그해도 창이 이동하지 않습니다. Ctrl 키를 누른 채 드래그하면 임시로 이동됩니다."
+          }
+        ]
+      },
+      "prefs": {
+        "title": "4. 환경 설정 (Preferences) 8대 탭 상세 안내",
+        "subtitle": "사용자 맞춤형 정밀 튜닝을 위한 8가지 독립 설정 패널",
+        "tabs": [
+          {
+            "name": "일반 (General)",
+            "desc": "자동 실행, 항상 위, 화면 가장자리 스냅, 최소화/닫기/이동 금지, 동일 프로그램 중복 실행 방지, 빈 곳 클릭 무시, 전역 단축키. 오른쪽에 언어 선택과 유지 관리(아이콘 재구성, 백업 가져오기/내보내기). [아이콘 재구성]은 아이콘 캐시를 비우고 모든 버튼 아이콘을 다시 읽으며, 대상 파일을 찾을 수 없는 버튼에는 빨간 X 무효 아이콘을 표시합니다."
+          },
+          {
+            "name": "모양 (Appearance)",
+            "desc": "4가지 색상 테마(Fluent Dark / Fluent Light / Midnight Glass / Classic Retro), 창 불투명도, UI 배율(50%~200%), 기본 모니터, 플랫 버튼."
+          },
+          {
+            "name": "버튼 및 그룹 (Buttons & Groups)",
+            "desc": "최대 15행 × 25열 격자 확장, 그룹 수 추가 및 4방향 탭 배치."
+          },
+          {
+            "name": "글꼴 (Fonts)",
+            "desc": "버튼 캡션, 상태 표시줄 및 그룹 탭 각각의 폰트, 크기, 스타일 독립 설정."
+          },
+          {
+            "name": "소리 (Sounds)",
+            "desc": "6가지 이벤트 효과음(버튼 실행, 네트워크 연결, 네트워크 연결 끊기, 그룹 전환, 객체 드롭, 버튼 작업). 각 이벤트는 없음 / 기본 내장 / 사용자 지정 WAV로 설정하고 미리 들을 수 있습니다."
+          },
+          {
+            "name": "폴더 (Folders)",
+            "desc": "파일 선택 대화 상자에 사용할 5가지 기본 폴더(명령, 인수, 아이콘, 사운드, 백업). 각각 기본값 또는 사용자 지정 경로를 선택할 수 있습니다."
+          },
+          {
+            "name": "네트워크 (Network)",
+            "desc": "네트워크 전화 접속 재연결 설정: 재연결 간격(초, 0 = 대기 없음)과 최대 재연결 횟수(0 = 무제한)."
+          },
+          {
+            "name": "보호 (Protection)",
+            "desc": "관리 비밀번호를 설정합니다. \"변경 보호\"를 켜면 설정 또는 버튼 속성 변경 시, \"종료 보호\"를 켜면 프로그램 종료 시 비밀번호가 필요합니다. 설정 메뉴와 끌어다 놓기는 유지할 수 있습니다."
+          }
+        ]
+      },
+      "i18n": {
+        "title": "5. 다국어 전환 및 순수 영문 백업 파일 규칙",
+        "subtitle": "글로벌 다국어 지원 및 문자 깨짐 없는 크로스 플랫폼 백업",
+        "desc": "QuickLaunch Win11은 Loc 다국어 엔진을 내장하여 모든 대화 상자, 메뉴, 서브 메뉴, 버튼 속성 및 도움말 문서를 완벽 현지화했습니다.",
+        "rules": [
+          {
+            "title": "10개국 언어 지원",
+            "desc": "한국어 (ko), 영어 (en), 중국어 간체 (zh-CN), 중국어 번체 (zh-TW), 일본어 (ja), 스페인어 (es), 프랑스어 (fr), 러시아어 (ru), 포르투갈어 (pt), 독일어 (de)."
+          },
+          {
+            "title": "OS 언어 자동 감지 (Auto)",
+            "desc": "'자동' 모드 선택 시 Windows 시스템 로캘을 감지하여 최적의 언어로 자동 설정됩니다."
+          },
+          {
+            "title": "순수 영문 백업 명명 규칙",
+            "desc": "백업 내보내기 시 QuickLaunch_Backup_yyyyMMdd_HHmmss.reg 형태의 순수 영문 파일명을 사용하여 다국어 시스템 간 인코딩 깨짐을 완전히 예방합니다."
+          },
+          {
+            "title": "안전한 필터 검증",
+            "desc": "가져오기/내보내기 시 완벽한 짝수 필터 형식을 준수하여 대화 상자 충돌을 원천 차단했습니다."
+          }
+        ]
+      },
+      "actions": {
+        "title": "6. 11대 시스템 바로 가기 작업",
+        "subtitle": "필수적인 Windows 관리 및 전원 제어를 원클릭으로 실행",
+        "table": [
+          {
+            "id": "1",
+            "name": "화면 보호기",
+            "en": "Screen Saver",
+            "desc": "화면 보호기 작동"
+          },
+          {
+            "id": "2",
+            "name": "실행",
+            "en": "Run Dialog",
+            "desc": "Windows 실행 대화 상자 표시"
+          },
+          {
+            "id": "3",
+            "name": "제어판",
+            "en": "Control Panel",
+            "desc": "Windows 제어판 열기"
+          },
+          {
+            "id": "4",
+            "name": "프로그램 추가/제거",
+            "en": "Add/Remove Programs",
+            "desc": "프로그램 및 기능 열기"
+          },
+          {
+            "id": "5",
+            "name": "화면 잠금",
+            "en": "Lock Computer",
+            "desc": "컴퓨터 즉시 잠금"
+          },
+          {
+            "id": "6",
+            "name": "로그아웃",
+            "en": "Log Off",
+            "desc": "현재 사용자 로그오프"
+          },
+          {
+            "id": "7",
+            "name": "시스템 종료",
+            "en": "Shut Down",
+            "desc": "컴퓨터 전원 끄기"
+          },
+          {
+            "id": "8",
+            "name": "다시 시작",
+            "en": "Restart",
+            "desc": "컴퓨터 재부팅"
+          },
+          {
+            "id": "9",
+            "name": "절전 모드",
+            "en": "Sleep",
+            "desc": "저전력 절전 상태 진입"
+          },
+          {
+            "id": "10",
+            "name": "최대 절전 모드",
+            "en": "Hibernate",
+            "desc": "현재 작업을 디스크에 저장"
+          },
+          {
+            "id": "11",
+            "name": "화면 끄기",
+            "en": "Turn Off Monitor",
+            "desc": "절전을 위해 모니터 전원 끄기"
+          }
+        ]
+      },
+      "faq": {
+        "title": "7. 단축키 및 자주 묻는 질문 (FAQ)",
+        "subtitle": "주요 단축키 목록 및 문제 해결 팁",
+        "hotkeys": [
+          {
+            "key": "F1",
+            "desc": "언제 어디서나 본 다국어 도움말 문서를 즉시 엽니다"
+          },
+          {
+            "key": "Ctrl + Tab",
+            "desc": "다음 그룹으로 순차 전환"
+          },
+          {
+            "key": "Ctrl + Shift + Tab",
+            "desc": "이전 그룹으로 역순 전환"
+          },
+          {
+            "key": "Ctrl + 휠",
+            "desc": "메인 인터페이스 크기를 50%~200% 사이에서 부드럽게 확대/축소"
+          },
+          {
+            "key": "Esc",
+            "desc": "복사, 교환, 정렬 작업을 취소하거나 대화 상자 닫기"
+          },
+          {
+            "key": "Alt + 클릭",
+            "desc": "선택한 슬롯의 버튼 속성 대화 상자 빠르게 열기"
+          }
+        ],
+        "faqs": [
+          {
+            "q": "Q: 부팅 시 자동 실행하려면 어떻게 하나요?",
+            "a": "A: 【환경 설정】->【일반】에서 'Windows 시작 시 자동 실행'을 체크하십시오."
+          },
+          {
+            "q": "Q: 관리자 권한 앱이 드래그 후 실행되지 않는다면?",
+            "a": "A: 해당 슬롯의 속성에서 '관리자 권한으로 실행 / 다른 사용자'를 체크하거나 QuickLaunch.exe 자체를 관리자 권한으로 실행하십시오."
+          },
+          {
+            "q": "Q: 이전 버전 설정을 가져오려면?",
+            "a": "A: 실행 시 기존 레지스트리(Software\\TurboLaunch)에서 자동 이전됩니다. 또는 환경 설정에서 백업 파일을 불러오실 수 있습니다."
+          }
+        ]
+      }
+    }
+  },
+  "es": {
+    "meta": {
+      "langName": "🇪🇸 Español (Spanish)",
+      "pageTitle": "QuickLaunch Win11 - Guía del Usuario y Documentación",
+      "brand": "QuickLaunch Win11",
+      "badge": "v2.0 Guía Oficial",
+      "subtitle": "Barra de herramientas de escritorio moderna y lanzador de alta velocidad para Windows 11",
+      "searchPlaceholder": "Buscar funciones, atajos, acciones (p. ej. apagar pantalla, escala, respaldo)...",
+      "navTitle": "Navegación",
+      "themeToggle": "Cambiar Tema",
+      "footer": "© 2026 QuickLaunch Win11 Team. Compatibilidad total. Compilación nativa de 64 bits."
+    },
+    "nav": [
+      {
+        "id": "intro",
+        "icon": "🚀",
+        "title": "1. Introducción y Visión General"
+      },
+      {
+        "id": "gestures",
+        "icon": "🖱️",
+        "title": "2. Gestos de Ratón e Interacción"
+      },
+      {
+        "id": "inhibit",
+        "icon": "🛡️",
+        "title": "3. Inhibición de Botones y Seguridad"
+      },
+      {
+        "id": "prefs",
+        "icon": "⚙️",
+        "title": "4. Guía de Preferencias (8 Pestañas)"
+      },
+      {
+        "id": "i18n",
+        "icon": "🌐",
+        "title": "5. Multilingüe y Respaldo en Inglés Puro"
+      },
+      {
+        "id": "actions",
+        "icon": "⚡",
+        "title": "6. 11 Acciones de Sistema Integradas"
+      },
+      {
+        "id": "faq",
+        "icon": "❓",
+        "title": "7. Atajos y Preguntas Frecuentes"
+      }
+    ],
+    "sections": {
+      "intro": {
+        "title": "1. Introducción y Visión General",
+        "subtitle": "Lanzador moderno nativo y barra de herramientas para Windows 11",
+        "desc": "QuickLaunch Win11 es una barra de herramientas moderna diseñada para Windows 11, que conserva el 100% de las configuraciones heredadas con arquitectura nativa de 64 bits, cuatro temas de color modernos y soporte para 10 idiomas.",
+        "cards": [
+          {
+            "icon": "⚡",
+            "title": "Rendimiento x64 Nativo",
+            "desc": "Construido en 64 bits nativos con optimización automática de memoria, manteniendo el consumo por debajo de 15MB."
+          },
+          {
+            "icon": "🎨",
+            "title": "Cuatro temas y bordes redondeados",
+            "desc": "Temas Fluent Dark, Fluent Light, Midnight Glass y Classic Retro, con ajuste de opacidad, esquinas redondeadas y botones planos."
+          },
+          {
+            "icon": "📂",
+            "title": "Arrastrar y Soltar",
+            "desc": "Suelte cualquier programa, documento, carpeta o acceso directo web en una ranura para configurarlo al instante."
+          },
+          {
+            "icon": "🚀",
+            "title": "Cambio Rápido de Grupos",
+            "desc": "Soporte para hasta 25 grupos independientes con pestañas en 4 direcciones (Superior, Inferior, Izquierda, Derecha)."
+          }
+        ]
+      },
+      "gestures": {
+        "title": "2. Gestos de Ratón e Interacción Diaria",
+        "subtitle": "Gestos diseñados para una administración de escritorio fluida y eficiente",
+        "items": [
+          {
+            "badge": "Doble Clic",
+            "title": "Doble clic en la barra de título para enrollar/desplegar",
+            "desc": "Haga doble clic en la barra de título superior para alternar entre la ventana completa y la barra enrollada compacta."
+          },
+          {
+            "badge": "Antierror",
+            "title": "Recuperación inteligente anti-disparo",
+            "desc": "Al estar enrollada, el paso rápido del cursor no desplegará la ventana; solo se restaura al hacer clic o arrastrar un archivo."
+          },
+          {
+            "badge": "Rueda",
+            "title": "Ctrl + Rueda: Escala Fluida",
+            "desc": "Mantenga Ctrl y gire la rueda del ratón para ajustar la escala de la interfaz entre 50% y 200% de forma continua."
+          },
+          {
+            "badge": "Ajuste",
+            "title": "Ajuste Magnético a Bordes",
+            "desc": "Al acercar la ventana a cualquier borde de la pantalla, se alinea magnéticamente y admite auto-ocultación."
+          },
+          {
+            "badge": "Organizar",
+            "title": "Copiar, Intercambiar y Organizar",
+            "desc": "Haga clic derecho en una ranura para Copiar, Intercambiar o Reordenar con un banner interactivo; pulse Esc para cancelar."
+          },
+          {
+            "badge": "Clic",
+            "title": "Ctrl + Clic: abrir carpeta contenedora",
+            "desc": "Mantenga Ctrl y haga clic en un botón de programa configurado para abrir el Explorador y seleccionar el programa (o el directorio de trabajo del botón)."
+          },
+          {
+            "badge": "Clic",
+            "title": "Shift + Clic: iniciar minimizado",
+            "desc": "Mantenga Shift y haga clic en un botón de programa para iniciar el destino minimizado."
+          },
+          {
+            "badge": "Soltar",
+            "title": "Soltar archivos sobre un botón",
+            "desc": "Al soltar archivos sobre un botón de programa configurado, sus rutas se pasan como argumentos si está activado 'Soltar y ejecutar'; los botones de carpeta preguntan si copiar o mover."
+          },
+          {
+            "badge": "Atajo",
+            "title": "Atajo global y varios monitores",
+            "desc": "Configure el atajo global (por defecto Ctrl+Alt+Q) en Preferencias -> General y active 'Mostrar en la posición del ratón' para centrar la ventana en el monitor del cursor."
+          }
+        ]
+      },
+      "inhibit": {
+        "title": "3. Inhibición de Botones de Control y Reglas de Seguridad",
+        "subtitle": "Evite cierres accidentales y mantenga un espacio de trabajo sólido",
+        "items": [
+          {
+            "badge": "Ocultar",
+            "title": "Inhibir Botón Minimizar",
+            "desc": "Oculta el botón minimizar de la esquina superior derecha para un diseño limpio."
+          },
+          {
+            "badge": "Proteger",
+            "title": "Inhibir Botón Cerrar",
+            "desc": "Oculta el botón cerrar para evitar salidas accidentales durante jornadas de multitarea intensa."
+          },
+          {
+            "badge": "Contraseña",
+            "title": "Protección por Contraseña",
+            "desc": "Establezca una contraseña en la pestaña Protección para bloquear cambios de configuración o cierre del programa."
+          },
+          {
+            "badge": "Barra",
+            "title": "Tres modos de barra de título",
+            "desc": "Admite barra de título \"Normal\", \"Mini\" y \"Oculta\" (modo mínimo). Use el menú principal \"Alternar barra de título\" para cambiar entre normal y oculta; la barra mini puede configurarse mediante un archivo de configuración importado o el registro."
+          },
+          {
+            "badge": "Mover",
+            "title": "Impedir mover la ventana",
+            "desc": "Active 'Impedir mover' en Preferencias -> General para bloquear la posición; mantenga Ctrl mientras arrastra la barra de título o estado para moverla temporalmente."
+          }
+        ]
+      },
+      "prefs": {
+        "title": "4. Guía de Preferencias (8 Pestañas Exclusivas)",
+        "subtitle": "Ocho paneles completos para una personalización minuciosa",
+        "tabs": [
+          {
+            "name": "General",
+            "desc": "Inicio automático, siempre visible, ajuste a bordes, impedir minimizar/cerrar/mover, evitar doble ejecución, ignorar clics en vacío y atajo global; la columna derecha tiene el selector de idioma y mantenimiento (reconstruir iconos, importar/exportar copia). 'Reconstruir iconos' borra la caché de iconos y recarga todos los iconos de botones; los botones cuyo archivo de destino no se encuentra muestran un icono no válido con X roja."
+          },
+          {
+            "name": "Apariencia",
+            "desc": "Cuatro temas de color (Fluent Dark, Fluent Light, Midnight Glass, Classic Retro), opacidad, escala de interfaz (50%~200%), monitor preferido y botones planos."
+          },
+          {
+            "name": "Botones y Grupos",
+            "desc": "Cuadrícula de hasta 15 filas × 25 columnas, número de grupos y pestañas en 4 bordes."
+          },
+          {
+            "name": "Fuentes",
+            "desc": "Configuración tipográfica independiente para botones, barra de estado y pestañas de grupo."
+          },
+          {
+            "name": "Sonidos",
+            "desc": "Seis eventos de sonido (iniciar botón, conectar red, desconectar red, cambiar grupo, soltar objeto, operación de botón); cada uno puede ser Ninguno / predeterminado / WAV personalizado con prueba."
+          },
+          {
+            "name": "Carpetas",
+            "desc": "Cinco carpetas predeterminadas para los diálogos de archivo: comandos, parámetros, iconos, sonidos y copias de seguridad (cada una puede ser la predeterminada o una ruta personalizada)."
+          },
+          {
+            "name": "Red",
+            "desc": "Ajustes de redial para conexiones de acceso telefónico: intervalo en segundos (0 = sin espera) y número máximo de reintentos (0 = ilimitado)."
+          },
+          {
+            "name": "Protección (Protection)",
+            "desc": "Defina una contraseña de administrador; con \"Proteger cambios\" activado, modificar ajustes o propiedades de botones requiere la contraseña, y con \"Proteger cierre\" activado, salir también la requiere. Los menús de configuración y el arrastrar y soltar pueden mantenerse disponibles."
+          }
+        ]
+      },
+      "i18n": {
+        "title": "5. Multilingüe y Nomenclatura de Respaldo en Inglés Puro",
+        "subtitle": "Estándares de internacionalización y respaldo sin problemas de codificación",
+        "desc": "QuickLaunch Win11 incluye un motor Loc dinámico en todos los diálogos, menús, propiedades y ayuda.",
+        "rules": [
+          {
+            "title": "10 Idiomas Completos",
+            "desc": "Español (es), Inglés (en), Chino Simplificado (zh-CN), Chino Tradicional (zh-TW), Japonés (ja), Coreano (ko), Francés (fr), Ruso (ru), Portugués (pt), Alemán (de)."
+          },
+          {
+            "title": "Detección Automática de Idioma",
+            "desc": "En modo 'Auto', detecta el idioma de Windows y aplica la traducción más adecuada."
+          },
+          {
+            "title": "Respaldo en Inglés Puro",
+            "desc": "Los archivos exportados siguen la convención QuickLaunch_Backup_yyyyMMdd_HHmmss.reg para evitar caracteres extraños."
+          },
+          {
+            "title": "Filtros Seguros de Diálogo",
+            "desc": "Cumple la norma de pares de filtros en OpenFileDialog para evitar excepciones de sistema."
+          }
+        ]
+      },
+      "actions": {
+        "title": "6. 11 Acciones de Sistema Integradas",
+        "subtitle": "Accesos directos con un solo clic para administración y energía",
+        "table": [
+          {
+            "id": "1",
+            "name": "Salvapantallas",
+            "en": "Screen Saver",
+            "desc": "Activar protector de pantalla"
+          },
+          {
+            "id": "2",
+            "name": "Ejecutar",
+            "en": "Run Dialog",
+            "desc": "Mostrar diálogo Ejecutar de Windows"
+          },
+          {
+            "id": "3",
+            "name": "Panel de control",
+            "en": "Control Panel",
+            "desc": "Abrir Panel de control"
+          },
+          {
+            "id": "4",
+            "name": "Agregar o quitar programas",
+            "en": "Add/Remove Programs",
+            "desc": "Abrir Programas y características"
+          },
+          {
+            "id": "5",
+            "name": "Bloquear equipo",
+            "en": "Lock Computer",
+            "desc": "Bloquear estación de trabajo"
+          },
+          {
+            "id": "6",
+            "name": "Cerrar sesión",
+            "en": "Log Off",
+            "desc": "Cerrar sesión del usuario actual"
+          },
+          {
+            "id": "7",
+            "name": "Apagar",
+            "en": "Shut Down",
+            "desc": "Apagar el equipo"
+          },
+          {
+            "id": "8",
+            "name": "Reiniciar",
+            "en": "Restart",
+            "desc": "Reiniciar el equipo"
+          },
+          {
+            "id": "9",
+            "name": "Suspender",
+            "en": "Sleep",
+            "desc": "Entrar en estado de suspensión"
+          },
+          {
+            "id": "10",
+            "name": "Hibernar",
+            "en": "Hibernate",
+            "desc": "Guardar sesión en disco duro"
+          },
+          {
+            "id": "11",
+            "name": "Apagar pantalla",
+            "en": "Turn Off Monitor",
+            "desc": "Desactivar pantalla para ahorrar energía"
+          }
+        ]
+      },
+      "faq": {
+        "title": "7. Atajos de Teclado y Preguntas Frecuentes (FAQ)",
+        "subtitle": "Lista de atajos cotidianos y solución de problemas",
+        "hotkeys": [
+          {
+            "key": "F1",
+            "desc": "Pulse F1 para abrir esta documentación multilingüe"
+          },
+          {
+            "key": "Ctrl + Tab",
+            "desc": "Cambia en sentido horario al siguiente grupo"
+          },
+          {
+            "key": "Ctrl + Shift + Tab",
+            "desc": "Cambia en sentido antihorario al grupo anterior"
+          },
+          {
+            "key": "Ctrl + Rueda",
+            "desc": "Ajusta la escala de la interfaz entre 50% y 200%"
+          },
+          {
+            "key": "Esc",
+            "desc": "Cancela operaciones de copia/reordenamiento o cierra diálogos"
+          },
+          {
+            "key": "Alt + Clic",
+            "desc": "Abre rápidamente las Propiedades del Botón en la ranura"
+          }
+        ],
+        "faqs": [
+          {
+            "q": "¿Cómo inicio la aplicación al arrancar Windows?",
+            "a": "Marque 'Ejecutar al iniciar Windows' en Preferencias -> General."
+          },
+          {
+            "q": "¿Por qué algunos programas elevados no inician tras arrastrarlos?",
+            "a": "Active 'Ejecutar como administrador / otro usuario' en las propiedades del botón correspondiente."
+          },
+          {
+            "q": "¿Cómo migrar configuraciones de versiones anteriores?",
+            "a": "QuickLaunch migra automáticamente los datos de Software\\TurboLaunch en el primer inicio."
+          }
+        ]
+      }
+    }
+  },
+  "fr": {
+    "meta": {
+      "langName": "🇫🇷 Français (French)",
+      "pageTitle": "QuickLaunch Win11 - Guide Utilisateur & Documentation",
+      "brand": "QuickLaunch Win11",
+      "badge": "v2.0 Guide Officiel",
+      "subtitle": "Barre d'outils de bureau moderne et lanceur ultra-rapide pour Windows 11",
+      "searchPlaceholder": "Rechercher fonctions, raccourcis, actions (ex: éteindre écran, échelle)...",
+      "navTitle": "Navigation",
+      "themeToggle": "Changer de Thème",
+      "footer": "© 2026 QuickLaunch Win11 Team. Rétrocompatibilité totale. Architecture x64 native."
+    },
+    "nav": [
+      {
+        "id": "intro",
+        "icon": "🚀",
+        "title": "1. Prise en Main & Vue d'Ensemble"
+      },
+      {
+        "id": "gestures",
+        "icon": "🖱️",
+        "title": "2. Gestes de la Souris & Interactions"
+      },
+      {
+        "id": "inhibit",
+        "icon": "🛡️",
+        "title": "3. Masquage des Boutons & Sécurité"
+      },
+      {
+        "id": "prefs",
+        "icon": "⚙️",
+        "title": "4. Guide des Préférences (8 Onglets)"
+      },
+      {
+        "id": "i18n",
+        "icon": "🌐",
+        "title": "5. Multilingue & Sauvegarde en Anglais Pur"
+      },
+      {
+        "id": "actions",
+        "icon": "⚡",
+        "title": "6. 11 Actions Système Intégrées"
+      },
+      {
+        "id": "faq",
+        "icon": "❓",
+        "title": "7. Raccourcis & Foire Aux Questions"
+      }
+    ],
+    "sections": {
+      "intro": {
+        "title": "1. Prise en Main & Vue d'Ensemble",
+        "subtitle": "Lanceur de bureau moderne natif et barre d'outils pour Windows 11",
+        "desc": "QuickLaunch Win11 est une barre d'outils moderne conçue pour Windows 11, préservant 100% des configurations antérieures avec une architecture 64 bits native, quatre thèmes de couleur modernes et 10 langues internationales.",
+        "cards": [
+          {
+            "icon": "⚡",
+            "title": "Performance x64 Native",
+            "desc": "Optimisation mémoire automatique maintenant l'empreinte sous les 15 Mo."
+          },
+          {
+            "icon": "🎨",
+            "title": "Quatre thèmes et coins arrondis",
+            "desc": "Thèmes Fluent Dark, Fluent Light, Midnight Glass et Classic Retro, avec réglage de l'opacité, coins arrondis et boutons plats."
+          },
+          {
+            "icon": "📂",
+            "title": "Glisser-Déposer Intuitif",
+            "desc": "Glissez tout programme, fichier, dossier ou URL sur un bouton pour le configurer."
+          },
+          {
+            "icon": "🚀",
+            "title": "Navigation Rapide de Groupes",
+            "desc": "Jusqu'à 25 groupes personnalisables avec onglets orientables dans les 4 directions."
+          }
+        ]
+      },
+      "gestures": {
+        "title": "2. Gestes de la Souris & Interactions Quotidiennes",
+        "subtitle": "Des gestes étudiés pour une gestion de bureau fluide et productive",
+        "items": [
+          {
+            "badge": "Double-clic",
+            "title": "Double-clic sur la barre de titre pour enrouler",
+            "desc": "Basculez instantanément entre la vue complète et la barre d'enroulement compacte."
+          },
+          {
+            "badge": "Anti-erreur",
+            "title": "Protection contre les déploiements involontaires",
+            "desc": "Le survol rapide du curseur n'ouvre pas la barre ; seul un clic franc ou un glisser-déposer la déploie."
+          },
+          {
+            "badge": "Molette",
+            "title": "Ctrl + Molette : Redimensionnement Fluide",
+            "desc": "Ajustez l'échelle de l'interface de 50% à 200% de manière continue et sans à-coups."
+          },
+          {
+            "badge": "Magnétisme",
+            "title": "Alignement Magnétique aux Bords",
+            "desc": "La fenêtre s'aligne magnétiquement aux bords de l'écran avec option de masquage automatique."
+          },
+          {
+            "badge": "Organisation",
+            "title": "Copier, Échanger et Agencer",
+            "desc": "Faites un clic droit pour réorganiser facilement vos boutons ; appuyez sur Échap pour annuler."
+          },
+          {
+            "badge": "Clic",
+            "title": "Ctrl + Clic : ouvrir le dossier contenant",
+            "desc": "Maintenez Ctrl et cliquez sur un bouton de programme configuré pour ouvrir l'Explorateur et sélectionner le programme (ou le dossier de travail du bouton)."
+          },
+          {
+            "badge": "Clic",
+            "title": "Maj + Clic : lancer réduit",
+            "desc": "Maintenez Maj et cliquez sur un bouton de programme pour lancer la cible réduite."
+          },
+          {
+            "badge": "Dépôt",
+            "title": "Déposer des fichiers sur un bouton",
+            "desc": "Déposer des fichiers sur un bouton de programme configuré transmet leurs chemins en arguments si « Déposer et lancer » est activé ; un bouton dossier demande s'il faut copier ou déplacer."
+          },
+          {
+            "badge": "Raccourci",
+            "title": "Raccourci global et multi-écrans",
+            "desc": "Définissez le raccourci global (Ctrl+Alt+Q par défaut) dans Préférences -> Général et activez « Afficher à la position de la souris » pour centrer la fenêtre sur l'écran du curseur."
+          }
+        ]
+      },
+      "inhibit": {
+        "title": "3. Masquage des Boutons de Contrôle & Sécurité",
+        "subtitle": "Prévenez les fermetures accidentelles et sécurisez votre barre",
+        "items": [
+          {
+            "badge": "Masquer",
+            "title": "Désactiver le Bouton Réduire",
+            "desc": "Masque le bouton de réduction pour une barre de titre épurée."
+          },
+          {
+            "badge": "Sécurité",
+            "title": "Désactiver le Bouton Fermer",
+            "desc": "Empêche toute fermeture inopinée lors de sessions de multitâche intenses."
+          },
+          {
+            "badge": "Mot de passe",
+            "title": "Protection par Mot de Passe",
+            "desc": "Verrouillez l'accès aux préférences, à l'édition et à la fermeture par mot de passe."
+          },
+          {
+            "badge": "Barre",
+            "title": "Trois modes de barre de titre",
+            "desc": "Prend en charge les barres de titre \"Normale\", \"Mini\" et \"Masquée\" (mode minimal). Utilisez le menu principal \"Basculer la barre de titre\" pour passer de normale à masquée ; la barre mini se définit via un fichier de configuration importé ou le registre."
+          },
+          {
+            "badge": "Déplacer",
+            "title": "Empêcher le déplacement de la fenêtre",
+            "desc": "Activez « Interdire le déplacement » dans Préférences -> Général pour verrouiller la position ; maintenez Ctrl en faisant glisser la barre de titre ou d'état pour la déplacer temporairement."
+          }
+        ]
+      },
+      "prefs": {
+        "title": "4. Guide des Préférences (8 Onglets Dédiés)",
+        "subtitle": "Huit panneaux de configuration exhaustifs",
+        "tabs": [
+          {
+            "name": "Général",
+            "desc": "Démarrage auto, toujours au premier plan, ancrage aux bords, interdiction réduire/fermer/déplacer, anti-double lancement, ignorer les clics vides et raccourci global ; la colonne de droite contient la langue et la maintenance (reconstruire les icônes, importer/exporter). « Reconstruire les icônes » vide le cache d'icônes et recharge toutes les icônes des boutons ; les boutons dont le fichier cible est introuvable affichent une icône non valide avec une croix rouge."
+          },
+          {
+            "name": "Apparence",
+            "desc": "Quatre thèmes de couleur (Fluent Dark, Fluent Light, Midnight Glass, Classic Retro), opacité, mise à l'échelle (50%~200%), écran préféré et boutons plats."
+          },
+          {
+            "name": "Boutons & Groupes",
+            "desc": "Grille jusqu'à 15 lignes × 25 colonnes et position des onglets."
+          },
+          {
+            "name": "Polices",
+            "desc": "Police, taille et style indépendants pour boutons, statut et onglets."
+          },
+          {
+            "name": "Sons",
+            "desc": "Six événements sonores (lancement de bouton, connexion réseau, déconnexion réseau, changement de groupe, dépôt d'objet, opération sur bouton) ; chacun peut être Aucun / par défaut / WAV personnalisé avec écoute test."
+          },
+          {
+            "name": "Dossiers",
+            "desc": "Cinq dossiers par défaut pour les sélecteurs de fichiers : commandes, paramètres, icônes, sons et sauvegardes (chacun par défaut ou personnalisé)."
+          },
+          {
+            "name": "Réseau",
+            "desc": "Paramètres de reconnexion d'accès distant : intervalle en secondes (0 = sans attente) et nombre maximal de tentatives (0 = illimité)."
+          },
+          {
+            "name": "Protection",
+            "desc": "Définissez un mot de passe administrateur ; avec « Protéger les modifications » activé, modifier les paramètres ou les propriétés des boutons exige le mot de passe, et avec « Protéger la fermeture » activé, quitter aussi. Les menus de configuration et le glisser-déposer peuvent rester disponibles."
+          }
+        ]
+      },
+      "i18n": {
+        "title": "5. Multilingue & Sauvegarde en Anglais Pur",
+        "subtitle": "Internationalisation intégrale et compatibilité sans faille",
+        "desc": "QuickLaunch Win11 dispose d'un moteur Loc couvrant tous les menus, fenêtres, propriétés et aides.",
+        "rules": [
+          {
+            "title": "10 Langues Prises en Charge",
+            "desc": "Français (fr), Anglais (en), Chinois Simplifié (zh-CN), Chinois Traditionnel (zh-TW), Japonais (ja), Coréen (ko), Espagnol (es), Russe (ru), Portugais (pt), Allemand (de)."
+          },
+          {
+            "title": "Détection Automatique de l'OS",
+            "desc": "Applique automatiquement la langue de votre système Windows."
+          },
+          {
+            "title": "Fichiers de Sauvegarde en Anglais Pur",
+            "desc": "Nommage sous la forme QuickLaunch_Backup_yyyyMMdd_HHmmss.reg sans caractères spéciaux."
+          },
+          {
+            "title": "Filtres Sécurisés",
+            "desc": "Filtres de dialogue strictement conformes pour éviter tout plantage du système."
+          }
+        ]
+      },
+      "actions": {
+        "title": "6. 11 Actions Système Intégrées",
+        "subtitle": "Raccourcis essentiels de gestion Windows et d'alimentation",
+        "table": [
+          {
+            "id": "1",
+            "name": "Écran de veille",
+            "en": "Screen Saver",
+            "desc": "Activer l'économiseur d'écran"
+          },
+          {
+            "id": "2",
+            "name": "Exécuter",
+            "en": "Run Dialog",
+            "desc": "Afficher la boîte de dialogue Exécuter"
+          },
+          {
+            "id": "3",
+            "name": "Panneau de configuration",
+            "en": "Control Panel",
+            "desc": "Ouvrir le panneau de configuration"
+          },
+          {
+            "id": "4",
+            "name": "Ajout/Suppression de programmes",
+            "en": "Add/Remove Programs",
+            "desc": "Ouvrir Applications et fonctionnalités"
+          },
+          {
+            "id": "5",
+            "name": "Verrouiller l'ordinateur",
+            "en": "Lock Computer",
+            "desc": "Verrouiller la session"
+          },
+          {
+            "id": "6",
+            "name": "Se déconnecter",
+            "en": "Log Off",
+            "desc": "Fermer la session utilisateur"
+          },
+          {
+            "id": "7",
+            "name": "Arrêter",
+            "en": "Shut Down",
+            "desc": "Mettre l'ordinateur hors tension"
+          },
+          {
+            "id": "8",
+            "name": "Redémarrer",
+            "en": "Restart",
+            "desc": "Redémarrer l'ordinateur"
+          },
+          {
+            "id": "9",
+            "name": "Veille",
+            "en": "Sleep",
+            "desc": "Passer en mode veille basse consommation"
+          },
+          {
+            "id": "10",
+            "name": "Veille prolongée",
+            "en": "Hibernate",
+            "desc": "Enregistrer la session sur le disque"
+          },
+          {
+            "id": "11",
+            "name": "Éteindre l'écran",
+            "en": "Turn Off Monitor",
+            "desc": "Mettre l'écran hors tension pour économiser l'énergie"
+          }
+        ]
+      },
+      "faq": {
+        "title": "7. Raccourcis Clavier & Foire Aux Questions (FAQ)",
+        "subtitle": "Raccourcis utiles et résolution des problèmes courants",
+        "hotkeys": [
+          {
+            "key": "F1",
+            "desc": "Ouvre cette documentation multilingue"
+          },
+          {
+            "key": "Ctrl + Tab",
+            "desc": "Passe au groupe suivant"
+          },
+          {
+            "key": "Ctrl + Shift + Tab",
+            "desc": "Revient au groupe précédent"
+          },
+          {
+            "key": "Ctrl + Molette",
+            "desc": "Modifie l'échelle de l'interface (50% à 200%)"
+          },
+          {
+            "key": "Échap",
+            "desc": "Annule l'opération en cours ou ferme la boîte active"
+          },
+          {
+            "key": "Alt + Clic",
+            "desc": "Ouvre les propriétés du bouton sélectionné"
+          }
+        ],
+        "faqs": [
+          {
+            "q": "Comment lancer l'application au démarrage de Windows ?",
+            "a": "Cochez 'Exécuter au démarrage de Windows' dans Préférences -> Général."
+          },
+          {
+            "q": "Pourquoi une application exécutée en admin ne démarre-t-elle pas ?",
+            "a": "Cochez 'Exécuter en tant qu'administrateur / autre utilisateur' dans les propriétés du bouton."
+          },
+          {
+            "q": "Comment restaurer d'anciennes configurations ?",
+            "a": "La migration est automatique depuis Software\\TurboLaunch. Vous pouvez aussi importer un fichier .reg."
+          }
+        ]
+      }
+    }
+  },
+  "ru": {
+    "meta": {
+      "langName": "🇷🇺 Русский (Russian)",
+      "pageTitle": "QuickLaunch Win11 - Руководство пользователя и документация",
+      "brand": "QuickLaunch Win11",
+      "badge": "v2.0 Официальное руководство",
+      "subtitle": "Современная панель инструментов и быстрый запуск для Windows 11",
+      "searchPlaceholder": "Поиск функций, горячих клавиш (напр. отключение экрана, масштаб)...",
+      "navTitle": "Навигация",
+      "themeToggle": "Сменить тему",
+      "footer": "© 2026 QuickLaunch Win11 Team. Полная совместимость. Нативная 64-битная архитектура."
+    },
+    "nav": [
+      {
+        "id": "intro",
+        "icon": "🚀",
+        "title": "1. Начало работы и обзор"
+      },
+      {
+        "id": "gestures",
+        "icon": "🖱️",
+        "title": "2. Жесты мыши и взаимодействие"
+      },
+      {
+        "id": "inhibit",
+        "icon": "🛡️",
+        "title": "3. Скрытие кнопок и защита"
+      },
+      {
+        "id": "prefs",
+        "icon": "⚙️",
+        "title": "4. Параметры (8 вкладок)"
+      },
+      {
+        "id": "i18n",
+        "icon": "🌐",
+        "title": "5. Мультиязычность и резервные копии"
+      },
+      {
+        "id": "actions",
+        "icon": "⚡",
+        "title": "6. 11 встроенных системных действий"
+      },
+      {
+        "id": "faq",
+        "icon": "❓",
+        "title": "7. Горячие клавиши и частые вопросы"
+      }
+    ],
+    "sections": {
+      "intro": {
+        "title": "1. Начало работы и обзор",
+        "subtitle": "Современный нативный лаунчер и панель инструментов для Windows 11",
+        "desc": "QuickLaunch Win11 — это высокопроизводительная панель быстрого запуска для Windows 11 с нативной 64-битной архитектурой, четырьмя современными цветовыми темами и поддержкой 10 языков.",
+        "cards": [
+          {
+            "icon": "⚡",
+            "title": "Нативная x64 производительность",
+            "desc": "Умное управление памятью удерживает рабочий набор в пределах 15 МБ."
+          },
+          {
+            "icon": "🎨",
+            "title": "Четыре темы и скруглённые углы",
+            "desc": "Темы Fluent Dark, Fluent Light, Midnight Glass и Classic Retro с настройкой прозрачности, скруглёнными углами окна и плоскими кнопками."
+          },
+          {
+            "icon": "📂",
+            "title": "Drag & Drop",
+            "desc": "Перетащите любую программу, файл, папку или URL в ячейку для мгновенной настройки."
+          },
+          {
+            "icon": "🚀",
+            "title": "Мгновенное переключение групп",
+            "desc": "До 25 настраиваемых групп с вкладками в любом из 4 направлений."
+          }
+        ]
+      },
+      "gestures": {
+        "title": "2. Жесты мыши и повседневное взаимодействие",
+        "subtitle": "Интуитивные жесты для удобного управления рабочим столом",
+        "items": [
+          {
+            "badge": "Двойной клик",
+            "title": "Двойной клик по заголовку: свернуть/развернуть",
+            "desc": "Мгновенное переключение между полным окном и компактной панелью."
+          },
+          {
+            "badge": "Защита",
+            "title": "Защита от случайного разворачивания",
+            "desc": "Быстрое движение курсора не раскрывает панель; требуется клик или перетаскивание."
+          },
+          {
+            "badge": "Колесо",
+            "title": "Ctrl + Колесо мыши: плавный масштаб",
+            "desc": "Плавное масштабирование интерфейса от 50% до 200%."
+          },
+          {
+            "badge": "Магнит",
+            "title": "Магнитное прилипание к краям",
+            "desc": "Окно аккуратно фиксируется у краев экрана с поддержкой автоскрытия."
+          },
+          {
+            "badge": "Порядок",
+            "title": "Копирование, обмен и перестановка",
+            "desc": "Правый клик по ячейке для изменения расположения кнопок; Esc для отмены."
+          },
+          {
+            "badge": "Клик",
+            "title": "Ctrl + клик: открыть папку с файлом",
+            "desc": "Удерживайте Ctrl и щёлкните настроенную кнопку программы, чтобы открыть Проводник и выделить программу (или рабочую папку кнопки)."
+          },
+          {
+            "badge": "Клик",
+            "title": "Shift + клик: запуск свёрнутым",
+            "desc": "Удерживайте Shift и щёлкните кнопку программы, чтобы запустить её свёрнутой."
+          },
+          {
+            "badge": "Перетаскивание",
+            "title": "Перетаскивание файлов на кнопку",
+            "desc": "При перетаскивании файлов на настроенную кнопку программы их пути передаются как аргументы командной строки, если включено «Перетащить и запустить»; кнопка-папка спросит, копировать или переместить."
+          },
+          {
+            "badge": "Горячая клавиша",
+            "title": "Глобальная горячая клавиша и несколько мониторов",
+            "desc": "Задайте глобальную горячую клавишу (по умолчанию Ctrl+Alt+Q) в Настройки -> Общие и включите «Показать у курсора мыши», чтобы окно центрировалось на мониторе с курсором."
+          }
+        ]
+      },
+      "inhibit": {
+        "title": "3. Скрытие кнопок управления и правила безопасности",
+        "subtitle": "Предотвращение случайного закрытия программы",
+        "items": [
+          {
+            "badge": "Скрыть",
+            "title": "Скрыть кнопку сворачивания",
+            "desc": "Убирает кнопку сворачивания для более строгого вида."
+          },
+          {
+            "badge": "Защита",
+            "title": "Скрыть кнопку закрытия",
+            "desc": "Исключает случайное завершение программы во время работы."
+          },
+          {
+            "badge": "Пароль",
+            "title": "Защита паролем",
+            "desc": "Блокировка доступа к настройкам и закрытию программы паролем."
+          },
+          {
+            "badge": "Заголовок",
+            "title": "Три режима заголовка окна",
+            "desc": "Поддерживаются режимы «Обычный», «Мини» и «Скрытый» (минималистичный). Пункт главного меню «Переключить строку заголовка» переключает обычный и скрытый режимы; мини-режим задаётся через импортированный файл конфигурации или реестр."
+          },
+          {
+            "badge": "Перемещение",
+            "title": "Запретить перемещение окна",
+            "desc": "Включите «Запретить перемещение» в Настройки -> Общие, чтобы зафиксировать положение окна; удерживайте Ctrl при перетаскивании строки заголовка или состояния для временного перемещения."
+          }
+        ]
+      },
+      "prefs": {
+        "title": "4. Руководство по параметрам (8 вкладок)",
+        "subtitle": "Подробные панели настроек для индивидуальной конфигурации",
+        "tabs": [
+          {
+            "name": "Общие",
+            "desc": "Автозапуск, поверх всех окон, прилипание к краям, запрет сворачивания/закрытия/перемещения, защита от повторного запуска, игнорирование пустых кликов и глобальная клавиша; справа — выбор языка и обслуживание (пересборка значков, импорт/экспорт). «Перестроить значки» очищает кэш значков и заново загружает значки всех кнопок; кнопки, у которых целевой файл не найден, показывают недействительный значок с красным крестом."
+          },
+          {
+            "name": "Внешний вид",
+            "desc": "Четыре цветовые темы (Fluent Dark, Fluent Light, Midnight Glass, Classic Retro), прозрачность окна, масштаб интерфейса (50%~200%), предпочитаемый монитор и плоские кнопки."
+          },
+          {
+            "name": "Кнопки и группы",
+            "desc": "Сетка до 15 строк × 25 столбцов и расположение вкладок."
+          },
+          {
+            "name": "Шрифты",
+            "desc": "Индивидуальные настройки шрифтов для кнопок, строки состояния и вкладок."
+          },
+          {
+            "name": "Звуки",
+            "desc": "Шесть звуковых событий (запуск кнопки, подключение к сети, отключение от сети, переключение группы, перетаскивание объекта, операция с кнопкой); для каждого — Нет / встроенный / свой WAV с прослушиванием."
+          },
+          {
+            "name": "Папки",
+            "desc": "Пять папок по умолчанию для диалогов выбора файлов: команды, параметры, значки, звуки и резервные копии (для каждой — по умолчанию или свой путь)."
+          },
+          {
+            "name": "Сеть",
+            "desc": "Параметры повторного набора для удалённого доступа: интервал в секундах (0 = без ожидания) и максимум попыток (0 = без ограничений)."
+          },
+          {
+            "name": "Защита (Protection)",
+            "desc": "Установите пароль администратора; при включённой «Защите изменений» изменение настроек или свойств кнопок требует пароля, при включённой «Защите закрытия» — выход из программы. Меню настройки и перетаскивание можно оставить доступными."
+          }
+        ]
+      },
+      "i18n": {
+        "title": "5. Мультиязычность и резервные копии на чистом английском",
+        "subtitle": "Глобальные стандарты совместимости без искажения кодировок",
+        "desc": "QuickLaunch Win11 полностью локализован на 10 языков.",
+        "rules": [
+          {
+            "title": "10 поддерживаемых языков",
+            "desc": "Русский (ru), Английский (en), Китайский упр. (zh-CN), Китайский трад. (zh-TW), Японский (ja), Корейский (ko), Испанский (es), Французский (fr), Португальский (pt), Немецкий (de)."
+          },
+          {
+            "title": "Автоопределение языка ОС",
+            "desc": "Автоматически подстраивается под системный язык Windows."
+          },
+          {
+            "title": "Имена файлов на чистом английском",
+            "desc": "Файлы резервных копий QuickLaunch_Backup_yyyyMMdd_HHmmss.reg исключают сбои кодировок."
+          },
+          {
+            "title": "Безопасные фильтры диалогов",
+            "desc": "Строго парные фильтры предотвращают ошибки в проводнике Windows."
+          }
+        ]
+      },
+      "actions": {
+        "title": "6. 11 встроенных системных действий",
+        "subtitle": "Быстрый доступ к управлению питанием и обслуживанию системы",
+        "table": [
+          {
+            "id": "1",
+            "name": "Заставка",
+            "en": "Screen Saver",
+            "desc": "Включить экранную заставку"
+          },
+          {
+            "id": "2",
+            "name": "Выполнить",
+            "en": "Run Dialog",
+            "desc": "Открыть диалог «Выполнить» Windows"
+          },
+          {
+            "id": "3",
+            "name": "Панель управления",
+            "en": "Control Panel",
+            "desc": "Открыть панель управления"
+          },
+          {
+            "id": "4",
+            "name": "Установка и удаление программ",
+            "en": "Add/Remove Programs",
+            "desc": "Открыть программы и компоненты"
+          },
+          {
+            "id": "5",
+            "name": "Блокировка",
+            "en": "Lock Computer",
+            "desc": "Немедленно заблокировать компьютер"
+          },
+          {
+            "id": "6",
+            "name": "Выход",
+            "en": "Log Off",
+            "desc": "Выйти из текущей учётной записи"
+          },
+          {
+            "id": "7",
+            "name": "Завершение работы",
+            "en": "Shut Down",
+            "desc": "Выключить компьютер"
+          },
+          {
+            "id": "8",
+            "name": "Перезагрузка",
+            "en": "Restart",
+            "desc": "Перезагрузить компьютер"
+          },
+          {
+            "id": "9",
+            "name": "Сон",
+            "en": "Sleep",
+            "desc": "Перевести компьютер в спящий режим"
+          },
+          {
+            "id": "10",
+            "name": "Гибернация",
+            "en": "Hibernate",
+            "desc": "Сохранить состояние на диск"
+          },
+          {
+            "id": "11",
+            "name": "Отключить экран",
+            "en": "Turn Off Monitor",
+            "desc": "Выключить питание монитора"
+          }
+        ]
+      },
+      "faq": {
+        "title": "7. Горячие клавиши и частые вопросы (FAQ)",
+        "subtitle": "Полезные комбинации клавиш и решение проблем",
+        "hotkeys": [
+          {
+            "key": "F1",
+            "desc": "Открыть эту мультиязычную справку"
+          },
+          {
+            "key": "Ctrl + Tab",
+            "desc": "Переход к следующей группе"
+          },
+          {
+            "key": "Ctrl + Shift + Tab",
+            "desc": "Переход к предыдущей группе"
+          },
+          {
+            "key": "Ctrl + Колесо",
+            "desc": "Масштабирование интерфейса от 50% до 200%"
+          },
+          {
+            "key": "Esc",
+            "desc": "Отмена действия или закрытие окна"
+          },
+          {
+            "key": "Alt + Клик",
+            "desc": "Быстрый вызов свойств кнопки"
+          }
+        ],
+        "faqs": [
+          {
+            "q": "Как включить автозагрузку с Windows?",
+            "a": "Отметьте 'Запускать при старте Windows' в меню Параметры -> Общие."
+          },
+          {
+            "q": "Почему некоторые программы не запускаются после перетаскивания?",
+            "a": "Включите 'Запуск от имени администратора / другого пользователя' в свойствах кнопки."
+          },
+          {
+            "q": "Как перенести старые настройки?",
+            "a": "Настройки из Software\\TurboLaunch мигрируют автоматически при первом запуске."
+          }
+        ]
+      }
+    }
+  },
+  "pt": {
+    "meta": {
+      "langName": "🇵🇹 Português (Portuguese)",
+      "pageTitle": "QuickLaunch Win11 - Guia do Usuário e Documentação",
+      "brand": "QuickLaunch Win11",
+      "badge": "v2.0 Guia Oficial",
+      "subtitle": "Barra de ferramentas moderna e inicializador rápido para Windows 11",
+      "searchPlaceholder": "Pesquisar recursos, atalhos, ações (ex: desligar tela, escala)...",
+      "navTitle": "Navegação",
+      "themeToggle": "Alternar Tema",
+      "footer": "© 2026 QuickLaunch Win11 Team. Compatibilidade total. Compilação x64 nativa."
+    },
+    "nav": [
+      {
+        "id": "intro",
+        "icon": "🚀",
+        "title": "1. Primeiros Passos & Visão Geral"
+      },
+      {
+        "id": "gestures",
+        "icon": "🖱️",
+        "title": "2. Gestos do Mouse & Interação"
+      },
+      {
+        "id": "inhibit",
+        "icon": "🛡️",
+        "title": "3. Ocultação de Botões & Segurança"
+      },
+      {
+        "id": "prefs",
+        "icon": "⚙️",
+        "title": "4. Guia de Preferências (8 Abas)"
+      },
+      {
+        "id": "i18n",
+        "icon": "🌐",
+        "title": "5. Multilíngue & Backup em Inglês Puro"
+      },
+      {
+        "id": "actions",
+        "icon": "⚡",
+        "title": "6. 11 Ações de Sistema Integradas"
+      },
+      {
+        "id": "faq",
+        "icon": "❓",
+        "title": "7. Atalhos & Perguntas Frequentes"
+      }
+    ],
+    "sections": {
+      "intro": {
+        "title": "1. Primeiros Passos & Visão Geral",
+        "subtitle": "Lançador moderno nativo e barra de ferramentas para Windows 11",
+        "desc": "O QuickLaunch Win11 é uma barra de ferramentas moderna desenvolvida para o Windows 11, mantendo 100% das configurações legadas com arquitetura nativa de 64 bits, quatro temas de cor modernos e 10 idiomas.",
+        "cards": [
+          {
+            "icon": "⚡",
+            "title": "Desempenho x64 Nativo",
+            "desc": "Otimização automática de memória mantendo o consumo abaixo de 15MB."
+          },
+          {
+            "icon": "🎨",
+            "title": "Quatro temas e cantos arredondados",
+            "desc": "Temas Fluent Dark, Fluent Light, Midnight Glass e Classic Retro, com ajuste de opacidade, cantos arredondados e botões planos."
+          },
+          {
+            "icon": "📂",
+            "title": "Arrastar e Soltar",
+            "desc": "Solte qualquer programa, arquivo, pasta ou URL em um slot para configurar na hora."
+          },
+          {
+            "icon": "🚀",
+            "title": "Troca Rápida de Grupos",
+            "desc": "Até 25 grupos com abas posicionáveis nas 4 direções sem lentidão."
+          }
+        ]
+      },
+      "gestures": {
+        "title": "2. Gestos do Mouse & Interação Diária",
+        "subtitle": "Gestos inteligentes para gerenciar sua área de trabalho com fluidez",
+        "items": [
+          {
+            "badge": "Duplo Clique",
+            "title": "Duplo clique no título para enrolar/desenrolar",
+            "desc": "Alterne instantaneamente entre a visualização completa e a barra compacta."
+          },
+          {
+            "badge": "Anti-erro",
+            "title": "Proteção contra aberturas acidentais",
+            "desc": "A passagem rápida do cursor não desenrola a barra; somente clique ou arrasto."
+          },
+          {
+            "badge": "Roda",
+            "title": "Ctrl + Roda: Escala Suave",
+            "desc": "Ajuste a escala da interface de 50% a 200% de forma contínua."
+          },
+          {
+            "badge": "Magnético",
+            "title": "Encaixe Magnético nas Bordas",
+            "desc": "Alinha-se magneticamente às bordas da tela com suporte a ocultação automática."
+          },
+          {
+            "badge": "Organizar",
+            "title": "Copiar, Trocar e Reordenar",
+            "desc": "Clique com o botão direito para organizar seus botões com um banner interativo."
+          },
+          {
+            "badge": "Clique",
+            "title": "Ctrl + Clique: abrir pasta contenedora",
+            "desc": "Segure Ctrl e clique em um botão de programa configurado para abrir o Explorer e selecionar o programa (ou a pasta de trabalho do botão)."
+          },
+          {
+            "badge": "Clique",
+            "title": "Shift + Clique: iniciar minimizado",
+            "desc": "Segure Shift e clique em um botão de programa para iniciar o destino minimizado."
+          },
+          {
+            "badge": "Soltar",
+            "title": "Soltar arquivos em um botão",
+            "desc": "Soltar arquivos em um botão de programa configurado passa seus caminhos como argumentos quando 'Soltar e executar' está ativo; botões de pasta perguntam se devem copiar ou mover."
+          },
+          {
+            "badge": "Atalho",
+            "title": "Atalho global e vários monitores",
+            "desc": "Defina o atalho global (Ctrl+Alt+Q por padrão) em Preferências -> Geral e ative 'Mostrar na posição do mouse' para centralizar a janela no monitor do cursor."
+          }
+        ]
+      },
+      "inhibit": {
+        "title": "3. Ocultação de Botões de Controle & Segurança",
+        "subtitle": "Evite fechamentos acidentais e garanta estabilidade",
+        "items": [
+          {
+            "badge": "Ocultar",
+            "title": "Inibir Botão Minimizar",
+            "desc": "Oculta o botão minimizar para um visual mais limpo."
+          },
+          {
+            "badge": "Segurança",
+            "title": "Inibir Botão Fechar",
+            "desc": "Evita saídas acidentais durante tarefas intensas."
+          },
+          {
+            "badge": "Senha",
+            "title": "Proteção por Senha",
+            "desc": "Bloqueie o acesso a configurações e fechamento com senha."
+          },
+          {
+            "badge": "Barra",
+            "title": "Três modos de barra de título",
+            "desc": "Suporta barra de título \"Normal\", \"Mini\" e \"Oculta\" (modo mínimo). Use o menu principal \"Alternar barra de título\" para alternar entre normal e oculta; a barra mini pode ser definida em um arquivo de configuração importado ou no registro."
+          },
+          {
+            "badge": "Mover",
+            "title": "Impedir mover a janela",
+            "desc": "Ative 'Impedir mover' em Preferências -> Geral para travar a posição; segure Ctrl ao arrastar a barra de título ou status para movê-la temporariamente."
+          }
+        ]
+      },
+      "prefs": {
+        "title": "4. Guia de Preferências (8 Abas Dedicadas)",
+        "subtitle": "Oito painéis completos para personalização total",
+        "tabs": [
+          {
+            "name": "Geral",
+            "desc": "Início automático, sempre no topo, encaixe nas bordas, impedir minimizar/fechar/mover, evitar execução duplicada, ignorar cliques vazios e atalho global; a coluna direita tem o idioma e a manutenção (recriar ícones, importar/exportar backup). 'Reconstruir ícones' limpa o cache de ícones e recarrega todos os ícones dos botões; botões cujo arquivo de destino não é encontrado exibem um ícone inválido com X vermelho."
+          },
+          {
+            "name": "Aparência",
+            "desc": "Quatro temas de cor (Fluent Dark, Fluent Light, Midnight Glass, Classic Retro), opacidade da janela, escala da interface (50%~200%), monitor preferido e botões planos."
+          },
+          {
+            "name": "Botões e Grupos",
+            "desc": "Grade de até 15 linhas × 25 colunas e posição das abas."
+          },
+          {
+            "name": "Fontes",
+            "desc": "Ajuste de fontes independente para botões, status e abas."
+          },
+          {
+            "name": "Sons",
+            "desc": "Seis eventos sonoros (iniciar botão, conectar rede, desconectar rede, trocar grupo, soltar objeto, operação de botão); cada um pode ser Nenhum / padrão interno / WAV personalizado com teste."
+          },
+          {
+            "name": "Pastas",
+            "desc": "Cinco pastas padrão para os seletores de arquivo: comandos, parâmetros, ícones, sons e backups (cada uma pode ser a padrão ou um caminho personalizado)."
+          },
+          {
+            "name": "Rede",
+            "desc": "Configurações de rediscagem para conexões discadas: intervalo em segundos (0 = sem espera) e máximo de tentativas (0 = ilimitado)."
+          },
+          {
+            "name": "Proteção (Protection)",
+            "desc": "Defina uma senha de administrador; com \"Proteger alterações\" ativado, modificar configurações ou propriedades de botões exige a senha, e com \"Proteger fechamento\" ativado, sair também a exige. Os menus de configuração e o arrastar e soltar podem ser mantidos."
+          }
+        ]
+      },
+      "i18n": {
+        "title": "5. Multilíngue & Nomenclatura de Backup em Inglês Puro",
+        "subtitle": "Padrões globais de internacionalização sem falhas de codificação",
+        "desc": "O QuickLaunch Win11 possui localização completa em 10 idiomas.",
+        "rules": [
+          {
+            "title": "10 Idiomas Nativos",
+            "desc": "Português (pt), Inglês (en), Chinês Simplificado (zh-CN), Chinês Tradicional (zh-TW), Japonês (ja), Coreano (ko), Espanhol (es), Francês (fr), Russo (ru), Alemão (de)."
+          },
+          {
+            "title": "Detecção Automática do SO",
+            "desc": "Adapta-se automaticamente ao idioma do Windows."
+          },
+          {
+            "title": "Backups em Inglês Puro",
+            "desc": "Arquivos no formato QuickLaunch_Backup_yyyyMMdd_HHmmss.reg eliminam incompatibilidades de caracteres."
+          },
+          {
+            "title": "Filtros Seguros de Diálogo",
+            "desc": "Filtros rigorosamente pareados garantem abertura sem falhas."
+          }
+        ]
+      },
+      "actions": {
+        "title": "6. 11 Ações de Sistema Integradas",
+        "subtitle": "Atalhos rápidos para manutenção do Windows e energia",
+        "table": [
+          {
+            "id": "1",
+            "name": "Protetor de tela",
+            "en": "Screen Saver",
+            "desc": "Ativar descanso de tela"
+          },
+          {
+            "id": "2",
+            "name": "Executar",
+            "en": "Run Dialog",
+            "desc": "Exibir caixa de diálogo Executar do Windows"
+          },
+          {
+            "id": "3",
+            "name": "Painel de controle",
+            "en": "Control Panel",
+            "desc": "Abrir Painel de Controle"
+          },
+          {
+            "id": "4",
+            "name": "Adicionar/Remover Programas",
+            "en": "Add/Remove Programs",
+            "desc": "Abrir Programas e Recursos"
+          },
+          {
+            "id": "5",
+            "name": "Bloquear computador",
+            "en": "Lock Computer",
+            "desc": "Bloquear estação de trabalho"
+          },
+          {
+            "id": "6",
+            "name": "Fazer logoff",
+            "en": "Log Off",
+            "desc": "Desconectar o usuário atual"
+          },
+          {
+            "id": "7",
+            "name": "Desligar",
+            "en": "Shut Down",
+            "desc": "Desligar o computador"
+          },
+          {
+            "id": "8",
+            "name": "Reiniciar",
+            "en": "Restart",
+            "desc": "Reiniciar o computador"
+          },
+          {
+            "id": "9",
+            "name": "Suspender",
+            "en": "Sleep",
+            "desc": "Entrar em modo de suspensão"
+          },
+          {
+            "id": "10",
+            "name": "Hibernar",
+            "en": "Hibernate",
+            "desc": "Salvar estado no disco rígido"
+          },
+          {
+            "id": "11",
+            "name": "Desligar tela",
+            "en": "Turn Off Monitor",
+            "desc": "Desligar o monitor para economizar energia"
+          }
+        ]
+      },
+      "faq": {
+        "title": "7. Teclas de Atalho & Perguntas Frequentes (FAQ)",
+        "subtitle": "Atalhos práticos e solução de problemas",
+        "hotkeys": [
+          {
+            "key": "F1",
+            "desc": "Abre esta documentação multilíngue"
+          },
+          {
+            "key": "Ctrl + Tab",
+            "desc": "Avança para o próximo grupo"
+          },
+          {
+            "key": "Ctrl + Shift + Tab",
+            "desc": "Retorna ao grupo anterior"
+          },
+          {
+            "key": "Ctrl + Roda",
+            "desc": "Ajusta a escala da interface de 50% a 200%"
+          },
+          {
+            "key": "Esc",
+            "desc": "Cancela operações em andamento ou fecha diálogos"
+          },
+          {
+            "key": "Alt + Clique",
+            "desc": "Abre as propriedades do botão selecionado"
+          }
+        ],
+        "faqs": [
+          {
+            "q": "Como iniciar junto com o Windows?",
+            "a": "Marque 'Executar ao iniciar o Windows' em Preferências -> Geral."
+          },
+          {
+            "q": "Por que aplicativos elevados não abrem?",
+            "a": "Ative 'Executar como Administrador / outro usuário' nas propriedades do botão."
+          },
+          {
+            "q": "Como migrar configurações antigas?",
+            "a": "A migração de Software\\TurboLaunch ocorre automaticamente no primeiro uso."
+          }
+        ]
+      }
+    }
+  },
+  "de": {
+    "meta": {
+      "langName": "🇩🇪 Deutsch (German)",
+      "pageTitle": "QuickLaunch Win11 - Benutzerhandbuch & Dokumentation",
+      "brand": "QuickLaunch Win11",
+      "badge": "v2.0 Offizieller Leitfaden",
+      "subtitle": "Moderne Desktop-Symbolleiste und Schnellstarter für Windows 11",
+      "searchPlaceholder": "Funktionen, Tastenkombinationen, Aktionen suchen (z. B. Bildschirm aus, Skalierung)...",
+      "navTitle": "Inhaltsverzeichnis",
+      "themeToggle": "Design umschalten",
+      "footer": "© 2026 QuickLaunch Win11 Team. Volle Abwärtskompatibilität. Native 64-Bit-Architektur."
+    },
+    "nav": [
+      {
+        "id": "intro",
+        "icon": "🚀",
+        "title": "1. Erste Schritte & Übersicht"
+      },
+      {
+        "id": "gestures",
+        "icon": "🖱️",
+        "title": "2. Mausgesten & Interaktionen"
+      },
+      {
+        "id": "inhibit",
+        "icon": "🛡️",
+        "title": "3. Schaltflächenschutz & Sicherheit"
+      },
+      {
+        "id": "prefs",
+        "icon": "⚙️",
+        "title": "4. Einstellungen (8 Registerkarten)"
+      },
+      {
+        "id": "i18n",
+        "icon": "🌐",
+        "title": "5. Mehrsprachigkeit & Backups"
+      },
+      {
+        "id": "actions",
+        "icon": "⚡",
+        "title": "6. 11 Integrierte Systemaktionen"
+      },
+      {
+        "id": "faq",
+        "icon": "❓",
+        "title": "7. Hotkeys & Häufige Fragen"
+      }
+    ],
+    "sections": {
+      "intro": {
+        "title": "1. Erste Schritte & Übersicht",
+        "subtitle": "Nativer moderner Desktop-Starter und Symbolleiste für Windows 11",
+        "desc": "QuickLaunch Win11 ist eine moderne Desktop-Symbolleiste für Windows 11, die bisherige Konfigurationen vollständig übernimmt und native 64-Bit-Leistung, vier moderne Farbdesigns und 10 Sprachen bietet.",
+        "cards": [
+          {
+            "icon": "⚡",
+            "title": "Native x64-Leistung",
+            "desc": "Automatische Speicherbereinigung hält den Arbeitssatz unter 15 MB."
+          },
+          {
+            "icon": "🎨",
+            "title": "Vier Designs & abgerundete Ecken",
+            "desc": "Fluent Dark, Fluent Light, Midnight Glass und Classic Retro mit Deckkraftregelung, abgerundeten Fensterecken und flachen Schaltflächen."
+          },
+          {
+            "icon": "📂",
+            "title": "Einfaches Drag & Drop",
+            "desc": "Ziehen Sie Programme, Dateien, Ordner oder Web-Links direkt auf ein Feld."
+          },
+          {
+            "icon": "🚀",
+            "title": "Schneller Gruppenwechsel",
+            "desc": "Bis zu 25 unabhängige Gruppen mit Registerkarten in 4 Richtungen."
+          }
+        ]
+      },
+      "gestures": {
+        "title": "2. Mausgesten & Tägliche Bedienung",
+        "subtitle": "Praktische Gesten für effiziente Desktop-Organisation",
+        "items": [
+          {
+            "badge": "Doppelklick",
+            "title": "Doppelklick auf Titelleiste: Einrollen/Ausrollen",
+            "desc": "Wechselt blitzschnell zwischen Vollansicht und kompakter Leiste."
+          },
+          {
+            "badge": "Fehlschutz",
+            "title": "Schutz vor unbeabsichtigtem Ausrollen",
+            "desc": "Schnelles Überstreichen rollt die Leiste nicht aus; nur Klick oder Ziehen."
+          },
+          {
+            "badge": "Mausrad",
+            "title": "Strg + Mausrad: Stufenlose Skalierung",
+            "desc": "Skalieren Sie die gesamte Oberfläche nahtlos von 50% bis 200%."
+          },
+          {
+            "badge": "Andocken",
+            "title": "Magnetisches Andocken an Bildschirmränder",
+            "desc": "Richtet sich automatisch an Rändern aus mit optionalem automatischem Verbergen."
+          },
+          {
+            "badge": "Anordnen",
+            "title": "Kopieren, Tauschen und Neuanordnen",
+            "desc": "Rechtsklick auf ein Feld zum Neuanordnen mit interaktivem Banner; Esc zum Abbrechen."
+          },
+          {
+            "badge": "Klick",
+            "title": "Strg + Klick: übergeordneten Ordner öffnen",
+            "desc": "Halten Sie Strg gedrückt und klicken Sie auf eine konfigurierte Programmschaltfläche, um den Explorer zu öffnen und das Programm (oder das Arbeitsverzeichnis der Schaltfläche) auszuwählen."
+          },
+          {
+            "badge": "Klick",
+            "title": "Umschalt + Klick: minimiert starten",
+            "desc": "Halten Sie Umschalt gedrückt und klicken Sie auf eine Programmschaltfläche, um das Ziel minimiert zu starten."
+          },
+          {
+            "badge": "Ablegen",
+            "title": "Dateien auf eine Schaltfläche ziehen",
+            "desc": "Beim Ablegen von Dateien auf eine konfigurierte Programmschaltfläche werden deren Pfade als Argumente übergeben, wenn „Ablegen und starten“ aktiviert ist; Ordner-Schaltflächen fragen, ob kopiert oder verschoben werden soll."
+          },
+          {
+            "badge": "Hotkey",
+            "title": "Globaler Hotkey & mehrere Monitore",
+            "desc": "Legen Sie den globalen Aufruf-Hotkey (Standard Strg+Alt+Q) unter Einstellungen -> Allgemein fest und aktivieren Sie „An Mausposition anzeigen“, um das Fenster auf dem Monitor des Cursors zu zentrieren."
+          }
+        ]
+      },
+      "inhibit": {
+        "title": "3. Schaltflächenschutz & Sicherheitsregeln",
+        "subtitle": "Verhindern Sie versehentliches Schließen der Anwendung",
+        "items": [
+          {
+            "badge": "Verbergen",
+            "title": "Minimieren-Schaltfläche ausblenden",
+            "desc": "Blendet die Minimieren-Schaltfläche für ein klares Design aus."
+          },
+          {
+            "badge": "Sicherheit",
+            "title": "Schließen-Schaltfläche ausblenden",
+            "desc": "Verhindert versehentliches Beenden bei Multitasking."
+          },
+          {
+            "badge": "Passwort",
+            "title": "Passwortschutz",
+            "desc": "Sperrt Einstellungen, Feldänderungen und Beenden mit einem Passwort."
+          },
+          {
+            "badge": "Titelleiste",
+            "title": "Drei Titelleisten-Modi",
+            "desc": "Unterstützt \"Normale\", \"Mini\" und \"Ausgeblendete\" Titelleisten (Minimalmodus). Über das Hauptmenü \"Titelleiste umschalten\" wechseln Sie zwischen normal und ausgeblendet; die Mini-Titelleiste lässt sich über eine importierte Konfigurationsdatei oder die Registrierung festlegen."
+          },
+          {
+            "badge": "Verschieben",
+            "title": "Verschieben des Fensters sperren",
+            "desc": "Aktivieren Sie „Verschieben sperren“ unter Einstellungen -> Allgemein, um die Position zu fixieren; halten Sie Strg beim Ziehen der Titel- oder Statusleiste gedrückt, um das Fenster vorübergehend zu verschieben."
+          }
+        ]
+      },
+      "prefs": {
+        "title": "4. Leitfaden zu den Einstellungen (8 Registerkarten)",
+        "subtitle": "Acht umfassende Konfigurationsbereiche für individuelle Anpassung",
+        "tabs": [
+          {
+            "name": "Allgemein",
+            "desc": "Autostart, immer im Vordergrund, Andocken an Ränder, Minimieren/Schließen/Verschieben sperren, Doppelstart verhindern, leere Klicks ignorieren und globaler Hotkey; rechts Sprache und Wartung (Symbole neu erstellen, Backup importieren/exportieren). „Symbole neu aufbauen“ leert den Symbol-Cache und lädt alle Schaltflächensymbole neu; Schaltflächen, deren Zieldatei nicht gefunden wird, zeigen ein ungültiges Symbol mit rotem X."
+          },
+          {
+            "name": "Erscheinungsbild",
+            "desc": "Vier Farbdesigns (Fluent Dark, Fluent Light, Midnight Glass, Classic Retro), Deckkraft, UI-Skalierung (50%~200%), bevorzugter Monitor und flache Schaltflächen."
+          },
+          {
+            "name": "Schaltflächen & Gruppen",
+            "desc": "Raster bis zu 15 Zeilen × 25 Spalten und Position der Registerkarten."
+          },
+          {
+            "name": "Schriftarten",
+            "desc": "Separate Schriftarteinstellungen für Schaltflächen, Statuszeile und Reiter."
+          },
+          {
+            "name": "Sounds",
+            "desc": "Sechs Klangereignisse (Schaltfläche starten, Netzwerk verbinden, Netzwerk trennen, Gruppe wechseln, Objekt ablegen, Schaltflächenvorgang); jeweils Keine / eingebauter Standard / eigene WAV-Datei mit Testwiedergabe."
+          },
+          {
+            "name": "Ordner",
+            "desc": "Fünf Standardordner für Dateiauswahldialoge: Befehle, Parameter, Symbole, Sounds und Backups (jeweils Standard oder eigener Pfad)."
+          },
+          {
+            "name": "Netzwerk",
+            "desc": "Einstellungen für erneutes Wählen bei DFÜ-Verbindungen: Intervall in Sekunden (0 = kein Warten) und maximale Versuche (0 = unbegrenzt)."
+          },
+          {
+            "name": "Schutz (Protection)",
+            "desc": "Legen Sie ein Administratorkennwort fest; mit „Änderungen schützen“ erfordert das Ändern von Einstellungen oder Schaltflächeneigenschaften das Kennwort, mit „Schließen schützen“ auch das Beenden. Konfigurationsmenüs und Drag & Drop können verfügbar bleiben."
+          }
+        ]
+      },
+      "i18n": {
+        "title": "5. Mehrsprachigkeit & Backups in reinem Englisch",
+        "subtitle": "Globale Standards für maximale Kompatibilität ohne Zeichensatzfehler",
+        "desc": "QuickLaunch Win11 ist in allen Menüs, Dialogen und Hilfen komplett in 10 Sprachen lokalisiert.",
+        "rules": [
+          {
+            "title": "10 Vollwertige Sprachen",
+            "desc": "Deutsch (de), Englisch (en), Vereinfachtes Chinesisch (zh-CN), Traditionelles Chinesisch (zh-TW), Japanisch (ja), Koreanisch (ko), Spanisch (es), Französisch (fr), Russisch (ru), Portugiesisch (pt)."
+          },
+          {
+            "title": "Automatische Erkennung der Systemsprache",
+            "desc": "Passt sich automatisch an Ihre Windows-Sprache an."
+          },
+          {
+            "title": "Dateinamen in reinem Englisch",
+            "desc": "Dateien wie QuickLaunch_Backup_yyyyMMdd_HHmmss.reg vermeiden Kodierungsfehler."
+          },
+          {
+            "title": "Sichere Dateifilter",
+            "desc": "Exakt gepaarte Dateifilter verhindern Abstürze in Dialogfenstern."
+          }
+        ]
+      },
+      "actions": {
+        "title": "6. 11 Integrierte Systemaktionen",
+        "subtitle": "Praktische Schnellzugriffe für Windows-Verwaltung und Energieoptionen",
+        "table": [
+          {
+            "id": "1",
+            "name": "Bildschirmschoner",
+            "en": "Screen Saver",
+            "desc": "Bildschirmschoner aktivieren"
+          },
+          {
+            "id": "2",
+            "name": "Ausführen",
+            "en": "Run Dialog",
+            "desc": "Windows-Ausführen-Dialog anzeigen"
+          },
+          {
+            "id": "3",
+            "name": "Systemsteuerung",
+            "en": "Control Panel",
+            "desc": "Windows-Systemsteuerung öffnen"
+          },
+          {
+            "id": "4",
+            "name": "Programme hinzufügen/entfernen",
+            "en": "Add/Remove Programs",
+            "desc": "Programme und Features"
+          },
+          {
+            "id": "5",
+            "name": "Computer sperren",
+            "en": "Lock Computer",
+            "desc": "Sofort sperren"
+          },
+          {
+            "id": "6",
+            "name": "Abmelden",
+            "en": "Log Off",
+            "desc": "Aktuellen Benutzer abmelden"
+          },
+          {
+            "id": "7",
+            "name": "Herunterfahren",
+            "en": "Shut Down",
+            "desc": "Computer ausschalten"
+          },
+          {
+            "id": "8",
+            "name": "Neu starten",
+            "en": "Restart",
+            "desc": "Computer neu starten"
+          },
+          {
+            "id": "9",
+            "name": "Energie sparen",
+            "en": "Sleep",
+            "desc": "In den Energiesparmodus wechseln"
+          },
+          {
+            "id": "10",
+            "name": "Ruhezustand",
+            "en": "Hibernate",
+            "desc": "Zustand auf Festplatte speichern"
+          },
+          {
+            "id": "11",
+            "name": "Bildschirm ausschalten",
+            "en": "Turn Off Monitor",
+            "desc": "Monitor zur Energieeinsparung ausschalten"
+          }
+        ]
+      },
+      "faq": {
+        "title": "7. Tastenkombinationen & Häufige Fragen (FAQ)",
+        "subtitle": "Wichtige Hotkeys und Tipps zur Fehlerbehebung",
+        "hotkeys": [
+          {
+            "key": "F1",
+            "desc": "Öffnet diese mehrsprachige Dokumentation"
+          },
+          {
+            "key": "Strg + Tab",
+            "desc": "Wechselt zur nächsten Gruppe"
+          },
+          {
+            "key": "Strg + Umschalt + Tab",
+            "desc": "Wechselt zur vorherigen Gruppe"
+          },
+          {
+            "key": "Strg + Mausrad",
+            "desc": "Skaliert die Oberfläche von 50% bis 200%"
+          },
+          {
+            "key": "Esc",
+            "desc": "Bricht Aktionen ab oder schließt Dialoge"
+          },
+          {
+            "key": "Alt + Klick",
+            "desc": "Öffnet die Eigenschaften des Feldes"
+          }
+        ],
+        "faqs": [
+          {
+            "q": "Wie aktiviere ich den Autostart?",
+            "a": "Aktivieren Sie 'Mit Windows starten' unter Einstellungen -> Allgemein."
+          },
+          {
+            "q": "Warum starten manche Admin-Programme nicht?",
+            "a": "Aktivieren Sie 'Als Administrator / anderer Benutzer ausführen' in den Schaltflächeneigenschaften."
+          },
+          {
+            "q": "Wie übernehme ich alte Einstellungen?",
+            "a": "Alte Daten aus Software\\TurboLaunch werden beim ersten Start automatisch migriert."
+          }
+        ]
+      }
+    }
+  }
+}
