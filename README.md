@@ -4,7 +4,7 @@
 [![Platform](https://img.shields.io/badge/Platform-Windows%2010%20%7C%2011%20%28x64%29-0078D6.svg)](https://microsoft.com/windows)
 [![Framework](https://img.shields.io/badge/.NET%20Framework-4.0%2B-512BD4.svg)](https://dotnet.microsoft.com/)
 [![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
-[![Language](https://img.shields.io/badge/Language-10%20Languages-orange.svg)](#-多语言支持--multi-language)
+[![Language](https://img.shields.io/badge/Language-10%20Languages-orange.svg)](#2-深度本地化与多语言生态10-languages)
 
 **QuickLaunch** 是一款专为 Windows 11 设计的轻量级、便携式桌面快速启动与程序管理工具。本项目基于经典快速启动神器 **TurboLaunch** 的全套核心功能模型与操作逻辑，采用现代 C# WPF 架构进行了彻底的重构与技术现代化升维。
 
@@ -20,7 +20,7 @@
 
 ### 1. 真正的单文件便携化架构（Single-file Portable）
 - **全托管资源内嵌**：内置 256×256 视网膜高清 Logo、多尺寸 `app.ico` 图标流与 6 大核心 WAV 交互音效（点击、按钮按压、群组切换、拖拽放置等），完全脱离对任何外部图片或音频素材的依赖。
-- **即拷即用，零污染**：不依赖安装程序，可直接放置于便携 U 盘或任何目录运行；原生提供一键 `.reg` 注册表配置导入/导出备份，多设备迁移配置无缝衔接。
+- **即拷即用，零污染**：不依赖任何 MSI/Setup 安装向导，可在 Win8/10/11 系统上做到完全解压即用；支持一键 `.reg` 注册表配置导入/导出备份，跨设备迁移便携无缝。
 
 ### 2. 深度本地化与多语言生态（10 Languages）
 - **多语言完整支持**：界面文字、右键上下文菜单、参数偏好设置、按钮属性、系统弹窗及离线帮助文档全面覆盖 10 种语言：
@@ -69,7 +69,7 @@
 
 ## 🛠️ 从源码构建（Build from Source）
 
-本项目采用极简、透明的 Windows 原生构建链，**无需安装笨重的 Visual Studio**，仅使用 Windows 操作系统自带的 `csc.exe` 即可在数秒内完成高质量全量编译！
+本项目采用极简、透明的 Windows 原生构建链，**无需安装笨重的 Visual Studio**，依托 64 位 Windows 系统自带的 .NET Framework64 `csc.exe` 编译器，数秒即可完成原生 x64 单文件全量构建！
 
 ### 快速编译步骤：
 1. 克隆本项目仓库：
@@ -98,7 +98,7 @@ QuickLaunch.exe --self-test
 === STRESS TEST SUMMARY: PASSED=30, FAILED=0 ===
 [PASS] 1. 软件版本号验证(v2.0)与内置6大WAV音效模块全就绪 (Version=2.0, LoadedCount=6/6)
 [PASS] 23. 软件程序集内嵌256x256视网膜高清Logo与图标流就绪及免外链验证 (bitmapOk=True, is256x256=True, src=Embedded)
-[PASS] 30. 软件主目录下多语言 Help.html 完备性与10国语言即时切换逻辑验证
+[PASS] 30. 软件主目录下多语言 Help.html 完备性、10国语言即时切换与直接调用逻辑验证
 ... (全部 30 项测试通过)
 ```
 
