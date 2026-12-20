@@ -1,7 +1,7 @@
 # QuickLaunch 🚀
 
 [![Release](https://img.shields.io/badge/Release-v2.0-blue.svg)](https://github.com/JingHG/QuickLaunch/releases)
-[![Platform](https://img.shields.io/badge/Platform-Windows%207%20%7C%208%20%7C%2010%20%7C%2011-0078D6.svg)](https://microsoft.com/windows)
+[![Platform](https://img.shields.io/badge/Platform-Windows%2010%20%7C%2011%20%28x64%29-0078D6.svg)](https://microsoft.com/windows)
 [![Framework](https://img.shields.io/badge/.NET%20Framework-4.0%2B-512BD4.svg)](https://dotnet.microsoft.com/)
 [![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![Language](https://img.shields.io/badge/Language-10%20Languages-orange.svg)](#-多语言支持--multi-language)
@@ -44,11 +44,14 @@
 
 ---
 
-## 🖥️ 运行环境要求
+## 🖥️ 运行环境与兼容性说明
 
-- **操作系统**：Windows 7 / Windows 8 / Windows 8.1 / Windows 10 / Windows 11（32 位 / 64 位）
-- **运行环境**：.NET Framework 4.0 或更高版本（Windows 8 / 10 / 11 均已原生内置，无需额外安装）
-- **依赖项**：**无**（无需任何第三方依赖或运行库，解压即用）
+- **推荐操作系统**：**Windows 11 / Windows 10（64 位）**（可获得原生圆角微光拟态、暗黑模式沉浸式标题栏及最佳高分屏 DPI 缩放体验）
+- **向下兼容支持**：
+  - **Windows 8 / 8.1（64 位）**：原生内置 .NET 4.5+，支持开箱即用（无 Win11 圆角微光特效，自动平稳降级）。
+  - **Windows 7 SP1（64 位）**：需系统中已预装 **.NET Framework 4.0 或更高版本**（Win7 原生出厂仅自带 .NET 3.5，若纯净系统未装 .NET 4.0+ 双击会提示安装环境）。
+- **系统架构要求**：**仅限 64 位（x64）架构**（当前预编译二进制采用 `/platform:x64` 原生编译，暂不支持 32 位 x86 操作系统）。
+- **第三方依赖项**：**无**（基于 Windows 原生 WPF 与 .NET Framework 基础类库，不依赖任何第三方 DLL 或 VC++ 运行库）。
 
 ---
 
