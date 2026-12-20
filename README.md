@@ -12,13 +12,9 @@
 
 ---
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="preview_dark.png">
-    <source media="(prefers-color-scheme: light)" srcset="preview_light.png">
-    <img alt="QuickLaunch 首次启动初始主界面" src="preview.png" width="480">
-  </picture>
-</p>
+<div align="center">
+  <img src="preview.png" alt="QuickLaunch 首次启动初始主界面" width="480" />
+</div>
 
 ---
 
