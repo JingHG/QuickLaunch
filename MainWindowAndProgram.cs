@@ -3726,6 +3726,18 @@ namespace TurboLaunchWin11
 
         private static int RunAutomatedVerification(string[] args, TurboSettings settings)
         {
+            bool isPristineShotOnly = (args != null && (args.Contains("--pristine-light-6groups") || args.Contains("--pristine-dark-6groups")));
+            if (isPristineShotOnly)
+            {
+                TurboSettings p = new TurboSettings();
+                p.ThemeName = args.Contains("--pristine-light-6groups") ? "FluentLight" : "FluentDark";
+                p.Groups = 6;
+                p.AutoMinimizeOrRollup = 0; // Ensure completely expanded, never auto-roll up
+                p.Buttons = new Dictionary<int, ButtonConfig>();
+                p.GroupNames = new List<string>();
+                p.EnsureGroupsAndButtons();
+                settings = p;
+            }
             string shotPath = null;
             for (int i = 0; i < args.Length - 1; i++)
             {
@@ -3743,9 +3755,16 @@ namespace TurboLaunchWin11
                 {
                     try
                     {
-                        await System.Threading.Tasks.Task.Delay(200);
+                        win.SetRollupState(false);
+                        win.UpdateLayout();
+                        await System.Threading.Tasks.Task.Delay(250);
+                        win.SetRollupState(false);
+                        win.UpdateLayout();
                         win.RenderToPngFile(shotPath);
-                        win.RunComprehensiveStressTests(outDir);
+                        if (!isPristineShotOnly)
+                        {
+                            win.RunComprehensiveStressTests(outDir);
+                        }
                     }
                     catch (Exception ex)
                     {
