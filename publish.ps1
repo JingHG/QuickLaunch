@@ -19,7 +19,7 @@ Write-Host ''
 Write-Host '[1/6] 正在执行全量静态编译 (compile.bat)...' -ForegroundColor Yellow
 & cmd.exe /c compile.bat
 if ($LASTEXITCODE -ne 0) {
-    Write-Error "编译失败，错误代码: $($cmdCompile.ExitCode)"
+    Write-Error '编译失败，返回非零退出代码！'
     exit 1
 }
 if (-not (Test-Path 'QuickLaunch.exe')) {
@@ -33,7 +33,7 @@ Write-Host ''
 Write-Host '[2/6] 正在执行 30 项严苛自动化回归测试套件 (--self-test)...' -ForegroundColor Yellow
 & .\QuickLaunch.exe --self-test
 if ($LASTEXITCODE -ne 0) {
-    Write-Error "自动化测试未全部通过，返回代码: $($pTest.ExitCode)"
+    Write-Error '自动化测试未全部通过！'
     exit 1
 }
 Write-Host '  -> 30 项自动化自检 100% 通过！质量门禁校验成功。' -ForegroundColor Green
@@ -67,13 +67,13 @@ Write-Host '[4/6] 正在校准更新 release/RELEASE_NOTES_$Version.md...' -Fore
 $notesFile = "release\RELEASE_NOTES_$Version.md"
 if (Test-Path $notesFile) {
     $notes = Get-Content $notesFile -Raw -Encoding utf8
-    $exeSizeKb = [math]::Round((Get-Item 'QuickLaunch.exe').Length / 1024, 1)
-    $helpSizeKb = [math]::Round((Get-Item 'Help.html').Length / 1024, 1)
-
-    $notes = [regex]::Replace($notes, '`[A-Fa-f0-9]{64}`(?= \|\r?\n\| `QuickLaunch\.exe`)', $hashZip)
-    $notes = [regex]::Replace($notes, '`[A-Fa-f0-9]{64}`(?= \|\r?\n\| `Help\.html`)', $hashExe)
-    $notes = [regex]::Replace($notes, '`[A-Fa-f0-9]{64}`(?= \|\r?\n\r?\n---)', $hashHelp)
-
+    $q = [char]96
+    $codeZip = $q + $hashZip + $q
+    $codeExe = $q + $hashExe + $q
+    $codeHelp = $q + $hashHelp + $q
+    $notes = [regex]::Replace($notes, '(?<=\| )(`?[A-Fa-f0-9]{64}`?)(?= \|\r?\n\| `QuickLaunch\.exe`)', $codeZip)
+    $notes = [regex]::Replace($notes, '(?<=\| )(`?[A-Fa-f0-9]{64}`?)(?= \|\r?\n\| `Help\.html`)', $codeExe)
+    $notes = [regex]::Replace($notes, '(?<=\| )(`?[A-Fa-f0-9]{64}`?)(?= \|\r?\n---)', $codeHelp)
     [System.IO.File]::WriteAllText((Resolve-Path $notesFile).Path, $notes, [System.Text.Encoding]::UTF8)
     Write-Host '  -> 发布日志哈希已精确校准更新。' -ForegroundColor Green
 }
