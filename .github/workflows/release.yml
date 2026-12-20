@@ -1,0 +1,68 @@
+name: Build and Release QuickLaunch
+
+on:
+  push:
+    tags:
+      - 'v*'
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    name: Build & Publish Release
+    runs-on: windows-latest
+
+    steps:
+      - name: Checkout Source Code
+        uses: actions/checkout@v4
+
+      - name: Setup .NET Framework Build Tools
+        run: |
+          $framework = "C:\Windows\Microsoft.NET\Framework64\v4.0.30319"
+          if (Test-Path "$framework\csc.exe") {
+            Write-Host "Found csc.exe in Framework64: $framework"
+          } else {
+            throw "csc.exe not found in standard .NET 4.0 Framework64 directory."
+          }
+
+      - name: Compile QuickLaunch (x64)
+        shell: cmd
+        run: |
+          call compile.bat
+
+      - name: Run Automated Regression Suite
+        shell: pwsh
+        run: |
+          $process = Start-Process -FilePath ".\QuickLaunch.exe" -ArgumentList "--self-test" -Wait -NoNewWindow -PassThru
+          if ($process.ExitCode -ne 0) {
+            throw "Automated self-test failed with exit code $($process.ExitCode)"
+          }
+          Write-Host "All automated regression tests passed successfully!"
+
+      - name: Package Portable Release
+        shell: pwsh
+        run: |
+          New-Item -ItemType Directory -Force -Path "release_artifacts" | Out-Null
+          $tag = "${{ github.ref_name }}"
+          $zipName = "QuickLaunch-$tag-Portable.zip"
+          Compress-Archive -Path "QuickLaunch.exe", "Help.html", "LICENSE" -DestinationPath "release_artifacts\$zipName" -Force
+
+          $hash = (Get-FileHash "release_artifacts\$zipName" -Algorithm SHA256).Hash
+          "$hash  $zipName" | Out-File -FilePath "release_artifacts\checksums.txt" -Encoding utf8
+
+          Write-Host "Release asset packaged: $zipName"
+          Write-Host "SHA256: $hash"
+
+      - name: Create GitHub Release
+        uses: softprops/action-gh-release@v2
+        with:
+          name: QuickLaunch ${{ github.ref_name }}
+          body_path: release/RELEASE_NOTES_v2.0.md
+          draft: false
+          prerelease: false
+          files: |
+            release_artifacts/QuickLaunch-*-Portable.zip
+            release_artifacts/checksums.txt
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
