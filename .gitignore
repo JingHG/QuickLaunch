@@ -53,3 +53,9 @@ Desktop.ini
 !preview.png
 !preview_dark.png
 !preview_light.png
+
+# Local Automation & One-off Scripts (Maintainer only)
+publish.bat
+publish.ps1
+make_doc_data.js
+test_help.js
