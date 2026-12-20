@@ -130,15 +130,50 @@ if ($SkipPush) {
     Write-Host '已跳过推送到远端仓库。本地已完成编译、自检、打包与打标！' -ForegroundColor Yellow
 } else {
     Write-Host "正在推送到远程仓库 origin (main 分支与 $Version 标签)..." -ForegroundColor Cyan
-    try {
-        & $git push -u origin main --tags --force
+    
+    # 探测本地代理端口，优先处理常见代理 (如 7897, 7890, 10808)
+    $candidateProxy = $null
+    foreach ($p in 7897, 7890, 10808, 10809, 1080) {
+        $listening = Get-NetTCPConnection -LocalPort $p -State Listen -ErrorAction SilentlyContinue
+        if ($listening) {
+            $candidateProxy = "http://127.0.0.1:$p"
+            break
+        }
+    }
+    
+    # 首次尝试直连推送
+    & $git push -u origin main --tags --force
+    $pushOk = ($LASTEXITCODE -eq 0)
+    
+    # 若直连失败且探测到本地代理，则自动使用代理智能重试
+    if (-not $pushOk -and $candidateProxy) {
+        Write-Host "直连 GitHub 超时，自动切换至检测到的本地代理 $candidateProxy 重试推送..." -ForegroundColor Yellow
+        & $git -c "http.proxy=$candidateProxy" -c "https.proxy=$candidateProxy" push -u origin main --tags --force
+        $pushOk = ($LASTEXITCODE -eq 0)
+        if ($pushOk) {
+            Write-Host "提示: 已通过代理 $candidateProxy 成功推送。建议执行 git config --global http.proxy $candidateProxy 固化设置。" -ForegroundColor Cyan
+        }
+    }
+    
+    if ($pushOk) {
+        Write-Host ''
         Write-Host '  -> 推送成功！代码与版本标签已同步至 GitHub。' -ForegroundColor Green
         Write-Host ''
         Write-Host '提示: 项目已配置 .github/workflows/release.yml 自动化工作流。' -ForegroundColor Yellow
         Write-Host "推送标签 ($Version) 后，GitHub Actions 云端将自动触发构建并创建 Release 资产！" -ForegroundColor Yellow
-    } catch {
-        Write-Warning "推送到 GitHub 时发生异常: $_"
-        Write-Host '请确认您已在 GitHub 创建了该仓库，并拥有推送权限。' -ForegroundColor Yellow
+        Write-Host '可在浏览器中访问以下地址查看仓库与发布页面：' -ForegroundColor Cyan
+        $webUrl = $currentRemote -replace '\.git$', '' -replace '^git@github\.com:', 'https://github.com/'
+        Write-Host "👉 $webUrl" -ForegroundColor White
+        Write-Host "👉 $webUrl/releases" -ForegroundColor White
+    } else {
+        Write-Host ''
+        Write-Host '[ERROR] 推送到 GitHub 失败！' -ForegroundColor Red
+        Write-Host '主要可能原因：网络连接 GitHub (443端口) 受到限制，或尚未配置 Git 代理。' -ForegroundColor Yellow
+        if ($candidateProxy) {
+            Write-Host "请尝试在终端中执行以下命令为 Git 设置本地代理：" -ForegroundColor Cyan
+            Write-Host "git config --global http.proxy $candidateProxy" -ForegroundColor White
+            Write-Host "git config --global https.proxy $candidateProxy" -ForegroundColor White
+        }
     }
 }
 Write-Host '==========================================================' -ForegroundColor Green
