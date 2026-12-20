@@ -99,7 +99,8 @@ Write-Host "  -> Git 标签 $Version 打标完成。" -ForegroundColor Green
 # 6. 推送至 GitHub
 Write-Host ''
 Write-Host '[6/6] 检查远端仓库配置并准备推送...' -ForegroundColor Yellow
-$currentRemote = & $git remote get-url origin 2>$null
+$hasOrigin = (& $git remote) -contains 'origin'
+$currentRemote = if ($hasOrigin) { (& $git remote get-url origin).Trim() } else { $null }
 if (-not $currentRemote) {
     if ([string]::IsNullOrWhiteSpace($RepoUrl)) {
         $defaultRepo = 'https://github.com/JingHG/QuickLaunch.git'
