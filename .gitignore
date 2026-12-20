@@ -7,6 +7,12 @@ obj/
 publish/
 release/
 
+# Compressed Archives
+*.zip
+*.7z
+*.rar
+*.tar.gz
+
 # Test & Stress Test Outputs
 debug_*.png
 test_*.png
@@ -19,20 +25,31 @@ build_*.txt
 # IDE & Editor Files
 .vs/
 .vscode/
+.idea/
 *.suo
 *.user
 *.userosscache
 *.sln.docstates
+*.DotSettings
+
+# Node & Script Dependencies
+node_modules/
+package-lock.json
+pnpm-lock.yaml
 
 # OS & Temporary Files
 Thumbs.db
 ehthumbs.db
 Desktop.ini
+.DS_Store
 *.tmp
 *.bak
 *.old
 *.swp
 *~
+*.orig
 
-# Keep necessary preview images
+# Keep necessary preview and documentation assets
+!preview.png
 !preview_dark.png
+!preview_light.png

@@ -30,10 +30,12 @@ set WPF=%FRAMEWORK%\WPF
 
 if %ERRORLEVEL% EQU 0 (
   echo COMPILE_OK: QuickLaunch.exe built successfully.
-  if exist "D:\Application\QuickLaunch" (
-    copy /y QuickLaunch.exe "D:\Application\QuickLaunch\QuickLaunch.exe" >nul
-    copy /y Help.html "D:\Application\QuickLaunch\Help.html" >nul
-    echo Deployed to D:\Application\QuickLaunch
+  if defined QUICKLAUNCH_DEPLOY_DIR (
+    if exist "%QUICKLAUNCH_DEPLOY_DIR%" (
+      copy /y QuickLaunch.exe "%QUICKLAUNCH_DEPLOY_DIR%\QuickLaunch.exe" >nul
+      copy /y Help.html "%QUICKLAUNCH_DEPLOY_DIR%\Help.html" >nul
+      echo Deployed to %QUICKLAUNCH_DEPLOY_DIR%
+    )
   )
 ) else (
   echo COMPILE_FAILED

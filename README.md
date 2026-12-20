@@ -60,7 +60,7 @@
 ## 📦 下载与使用指南
 
 1. 进入 [Releases 页面](https://github.com/JingHG/QuickLaunch/releases) 下载最新版本的 `QuickLaunch-v2.0-Portable.zip`。
-2. 解压至本地任意目录（例如 `D:\Application\QuickLaunch` 或 U 盘）。
+2. 解压至本地任意目录（例如 `C:\Tools\QuickLaunch` 或 U 盘）。
 3. 双击运行 `QuickLaunch.exe` 即可启动。
 4. **快速上手**：
    - 直接将桌面快捷方式、程序文件或网页链接**拖拽**到主界面的按钮格子里即可完成添加。

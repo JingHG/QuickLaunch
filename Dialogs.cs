@@ -1,4 +1,4 @@
-﻿using System;
+using System;
 using System.Collections.Generic;
 using System.Diagnostics;
 using System.IO;
@@ -1681,10 +1681,8 @@ namespace TurboLaunchWin11
                     };
                     if (!string.IsNullOrWhiteSpace(_settings.DefaultFolderBackups) && Directory.Exists(_settings.DefaultFolderBackups))
                         ofd.InitialDirectory = _settings.DefaultFolderBackups;
-                    else if (Directory.Exists(@"D:\Application\QuickLaunch"))
-                        ofd.InitialDirectory = @"D:\Application\QuickLaunch";
-                    else if (Directory.Exists(@"D:\Application\TurboLaunch"))
-                        ofd.InitialDirectory = @"D:\Application\TurboLaunch";
+                    else
+                        ofd.InitialDirectory = AppDomain.CurrentDomain.BaseDirectory;
 
                     if (ofd.ShowDialog(this) == true)
                     {
@@ -1744,10 +1742,7 @@ namespace TurboLaunchWin11
                     };
                     if (!string.IsNullOrWhiteSpace(_settings.DefaultFolderBackups) && Directory.Exists(_settings.DefaultFolderBackups))
                         sfd.InitialDirectory = _settings.DefaultFolderBackups;
-                    else if (Directory.Exists(@"D:\Application\QuickLaunch"))
-                        sfd.InitialDirectory = @"D:\Application\QuickLaunch";
-                    else if (Directory.Exists(@"D:\Application\TurboLaunch"))
-                        sfd.InitialDirectory = @"D:\Application\TurboLaunch";
+                    else sfd.InitialDirectory = AppDomain.CurrentDomain.BaseDirectory;
 
                     if (sfd.ShowDialog(this) == true)
                     {

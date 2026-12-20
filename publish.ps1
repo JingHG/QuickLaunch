@@ -1,4 +1,4 @@
-﻿# QuickLaunch automated build, test and publish script
+# QuickLaunch automated build, test and publish script
 [CmdletBinding()]
 param(
     [string]$RepoUrl = '',
@@ -81,8 +81,16 @@ if (Test-Path $notesFile) {
 # 5. Git 仓库同步与打标
 Write-Host ''
 Write-Host '[5/6] 正在同步本地 Git 提交与发布标签 ($Version)...' -ForegroundColor Yellow
-$git = 'C:\Users\Jing\AppData\Local\Programs\Git\cmd\git.exe'
-if (-not (Test-Path $git)) { $git = 'git' }
+$git = 'git'
+if (Get-Command 'git' -ErrorAction SilentlyContinue) {
+    $git = 'git'
+} elseif (Test-Path "$env:LOCALAPPDATA\Programs\Git\cmd\git.exe") {
+    $git = "$env:LOCALAPPDATA\Programs\Git\cmd\git.exe"
+} elseif (Test-Path "$env:ProgramFiles\Git\cmd\git.exe") {
+    $git = "$env:ProgramFiles\Git\cmd\git.exe"
+} elseif (Test-Path "${env:ProgramFiles(x86)}\Git\cmd\git.exe") {
+    $git = "${env:ProgramFiles(x86)}\Git\cmd\git.exe"
+}
 & $git add -A
 $status = & $git status --porcelain
 if ($status) {

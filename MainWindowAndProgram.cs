@@ -2051,22 +2051,6 @@ namespace TurboLaunchWin11
             {
                 string baseDir = AppDomain.CurrentDomain.BaseDirectory;
                 string helpHtmlPath = Path.Combine(baseDir, "Help.html");
-                if (!File.Exists(helpHtmlPath))
-                {
-                    helpHtmlPath = @"D:\Application\QuickLaunch\Help.html";
-                }
-                if (!File.Exists(helpHtmlPath))
-                {
-                    helpHtmlPath = @"D:\Application\QuickLaunch\Help.html";
-                }
-                if (!File.Exists(helpHtmlPath))
-                {
-                    helpHtmlPath = @"D:\Application\TurboLaunch\Help.html";
-                }
-                if (!File.Exists(helpHtmlPath))
-                {
-                    helpHtmlPath = Path.Combine(baseDir, "Help", "index.html");
-                }
 
                 if (File.Exists(helpHtmlPath))
                 {
@@ -3232,8 +3216,6 @@ namespace TurboLaunchWin11
                 {
                     string baseDir = AppDomain.CurrentDomain.BaseDirectory;
                     string testHelpHtml = Path.Combine(baseDir, "Help.html");
-                    if (!File.Exists(testHelpHtml)) testHelpHtml = @"D:\Application\QuickLaunch\Help.html";
-                    if (!File.Exists(testHelpHtml)) testHelpHtml = @"D:\Application\TurboLaunch\Help.html";
                     fileExists = File.Exists(testHelpHtml);
                     if (fileExists)
                     {
@@ -3344,7 +3326,8 @@ namespace TurboLaunchWin11
                     null,
                     new[] { typeof(IDataObject), typeof(DragDropKeyStates), typeof(DragDropEffects), typeof(DependencyObject), typeof(Point) },
                     null);
-                DataObject testDataObj = new DataObject(DataFormats.FileDrop, new[] { File.Exists(@"D:\Application\QuickLaunch\QuickLaunch.exe") ? @"D:\Application\QuickLaunch\QuickLaunch.exe" : @"D:\Application\TurboLaunch\QuickLaunch.exe" });
+                string selfExe = Process.GetCurrentProcess().MainModule.FileName;
+                DataObject testDataObj = new DataObject(DataFormats.FileDrop, new[] { File.Exists(selfExe) ? selfExe : Path.Combine(AppDomain.CurrentDomain.BaseDirectory, "QuickLaunch.exe") });
 
                 // Simulate dragging over the rolled-up bar -> MUST automatically restore the window!
                 DragEventArgs dragEnterArgs = (DragEventArgs)dragCtor.Invoke(new object[] { testDataObj, DragDropKeyStates.LeftMouseButton, DragDropEffects.Copy, _outerBorder, new Point(10, 10) });
