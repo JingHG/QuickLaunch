@@ -12,7 +12,9 @@
 
 ---
 
-![QuickLaunch Preview](preview_dark.png)
+<p align="center">
+  <img src="preview.png" alt="QuickLaunch 现代化 Fluent 界面预览" width="680" />
+</p>
 
 ---
 
